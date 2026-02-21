@@ -1,0 +1,305 @@
+[
+	{
+		"name": "chatGPT",
+		"keywords": ["ai", "gpt", "generative", "chat"],
+		"url": "https://chat.openai.com/chat",
+		"ref": "",
+		"description": "Chat with an AI model trained by OpenAI. It can generate human-like text based on the input you provide.",
+		"note": 5
+	},
+	{
+		"name": "perplexity",
+		"keywords": ["ai", "search", "generative", "chat"],
+		"url": "https://perplexity.ai/",
+		"ref": "",
+		"description": "Search for AI models and chat with them. You can also upload your own files to generate text based on them. Perplexity AI unlocks the power of knowledge with information discovery and sharing.",
+		"note": 5
+	},
+	{
+		"name": "phind",
+		"keywords": ["ai", "search", "generative", "dev", "chat"],
+		"url": "https://www.phind.com/",
+		"ref": "",
+		"description": "Phind is an intelligent answer engine for developers. Focused on helping you solve challenging problems, it uses generative AI to give you the answer you're looking for.",
+		"note": 5
+	},
+	{
+		"name": "claude",
+		"keywords": ["ai", "generative", "chat"],
+		"url": "https://claude.ai/chat",
+		"ref": "",
+		"description": "Claude is a conversational AI that can generate human-like text based on the input you provide. You can also upload your own files to generate text based on them.",
+		"note": 5
+	},
+	{
+		"name": "leonardo ai",
+		"keywords": ["ai", "image", "imagine", "generative", "logo", "illustrator"],
+		"url": "https://leonardo.ai/",
+		"ref": "",
+		"description": "Transform your projects with our AI image generator. Generate high-quality, AI generated images with unparalleled speed and style to elevate your creative ...",
+		"note": 5
+	},
+	{
+		"name": "midjourney",
+		"keywords": ["ai", "image", "imagine", "generative", "logo", "illustrator"],
+		"url": "https://midjourney.com/",
+		"ref": "",
+		"description": "An independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.",
+		"note": 5
+	},
+	{
+		"name": "midjourney-free",
+		"keywords": ["ai", "image", "imagine", "generative"],
+		"url": "https://t.me/freemidjourney",
+		"ref": "",
+		"description": "Midjourney Free is a Telegram bot that generates AI images for free. You can use it to generate high-quality, AI-generated images with unparalleled speed and style.",
+		"note": 4
+	},
+	{
+		"name": "mistral ai",
+		"keywords": [
+			"ai",
+			"mistral",
+			"generative",
+			"finetune",
+			"llm",
+			"model",
+			"opensource",
+			"chat"
+		],
+		"url": "https://mistral.ai/fr/",
+		"ref": "",
+		"description": "A generative AI, open and portable, for developers and businesses.",
+		"note": 5
+	},
+	{
+		"name": "prompt collection",
+		"keywords": ["ai", "prompt", "collection"],
+		"url": "https://www.prompt-collection.com/",
+		"ref": "",
+		"description": "Welcome to the “Awesome ChatGPT Prompts” repository! This is a collection of prompt examples to be used with the ChatGPT model.",
+		"note": 5
+	},
+	{
+		"name": "text to speech - google",
+		"keywords": ["ai", "text", "speech", "google"],
+		"url": "https://cloud.google.com/text-to-speech?hl=fr",
+		"ref": "",
+		"description": "Convert text to speech with Google's Text-to-Speech API. You can use this API to generate human-like speech from text.",
+		"note": 5
+	},
+	{
+		"name": "speech to text - google",
+		"keywords": ["ai", "text", "speech", "google"],
+		"url": "https://cloud.google.com/speech-to-text",
+		"ref": "",
+		"description": "Convert speech to text with Google's Speech-to-Text API. You can use this API to transcribe audio into text.",
+		"note": 5
+	},
+	{
+		"name": "speechtexter",
+		"keywords": ["ai", "speech", "text", "transciption", "audio"],
+		"url": "https://www.speechtexter.com/",
+		"ref": "",
+		"description": "SpeechTexter is a free online speech recognition software that converts your speech to text.",
+		"note": 5
+	},
+	{
+		"name": "summarize ai",
+		"keywords": [
+			"ai",
+			"summarize",
+			"article",
+			"video",
+			"youtube",
+			"generative",
+			"transcription",
+			"audio"
+		],
+		"url": "https://www.summarize.tech/",
+		"ref": "",
+		"description": "Summarize AI is a tool that can summarize YouTube videos to text. It uses AI to generate a summary of the video's content.",
+		"note": 5
+	},
+	{
+		"name": "upscale-image",
+		"keywords": ["ai", "image", "upscaler", "enhance"],
+		"url": "https://www.iloveimg.com/upscale-image",
+		"ref": "",
+		"description": "Upscale your images with AI. Enhance the quality of your images using AI technology.",
+		"note": 5
+	},
+	{
+		"name": "doctransgpt",
+		"keywords": ["ai", "gpt", "translator", "pdf"],
+		"url": "https://doctransgpt.com/",
+		"ref": "",
+		"description": "Translate PDFs with AI. DoctransGPT is a tool that can translate PDFs using AI technology.",
+		"note": 4
+	},
+	{
+		"name": "project IDX",
+		"keywords": ["ai", "editor", "ide", "code", "cloud", "fullstack"],
+		"url": "https://projectidx.com/",
+		"ref": "",
+		"description": "Project IDX is a fully web-based workspace for full-stack application development, powered by the latest generative AI (optimized by Codey and PaLM 2).",
+		"note": 5
+	},
+	{
+		"name": "yuka",
+		"keywords": ["ai", "3d", "engine", "pathfinding", "javascript"],
+		"url": "https://mugen87.github.io/yuka/",
+		"ref": "",
+		"description": "Yuka is an artificial intelligence engine for 3D games. It's designed to handle non-player characters (NPCs) in complex 3D environments.",
+		"note": 4
+	},
+	{
+		"name": "huggingface",
+		"keywords": [
+			"ai",
+			"community",
+			"ml",
+			"gpt",
+			"mistral",
+			"llama",
+			"model",
+			"llm",
+			"nlp"
+		],
+		"url": "https://huggingface.co/",
+		"ref": "",
+		"description": "A platform for building, training, and deploying state-of-the-art machine learning models.",
+		"note": 5
+	},
+	{
+		"name": "gitnarrator",
+		"keywords": ["ai", "generative", "article", "github", "project"],
+		"url": "https://git-narrator.vercel.app/",
+		"ref": "https://github.com/codesmith-emmy/gitNarrator",
+		"description": "An application that generates well-crafted articles about GitHub projects based on user input.",
+		"note": 4
+	},
+	{
+		"name": "anythingllm",
+		"keywords": [
+			"ai",
+			"generative",
+			"finetune",
+			"opensource",
+			"model",
+			"llm",
+			"local",
+			"privacy",
+			"security",
+			"rag"
+		],
+		"url": "https://useanything.com",
+		"ref": "",
+		"description": "An open-source, feature-rich document chatbot that allows users to interact with their documents locally or on the cloud with full privacy controls.",
+		"note": 5
+	},
+	{
+		"name": "llama",
+		"keywords": [
+			"ai",
+			"llama",
+			"generative",
+			"finetune",
+			"llm",
+			"model",
+			"opensource",
+			"chat"
+		],
+		"url": "https://llama.meta.com/",
+		"ref": "https://github.com/facebookresearch/llama",
+		"description": "LLaMA (Large Language Model Meta AI) is a series of foundational language models, ranging from 7 billion to 70 billion parameters, developed by Facebook's AI Research (FAIR) team.",
+		"note": 5
+	},
+	{
+		"name": "together ai",
+		"keywords": [
+			"ai",
+			"service",
+			"dashboard",
+			"monitoring",
+			"generative",
+			"finetune",
+			"llm",
+			"model",
+			"api",
+			"rag"
+		],
+		"url": "https://api.together.xyz/",
+		"ref": "",
+		"description": "Run and fine-tune generative AI models with easy-to-use APIs and highly scalable infrastructure. Train & deploy models at scale on our AI Acceleration Cloud ...",
+		"note": 5
+	},
+	{
+		"name": "langchain",
+		"keywords": [
+			"ai",
+			"service",
+			"dashboard",
+			"monitoring",
+			"generative",
+			"finetune",
+			"llm",
+			"model",
+			"api",
+			"rag",
+			"opensource"
+		],
+		"url": "https://langchain.com/",
+		"ref": "",
+		"description": "LangChain is an open-source framework designed to facilitate the development of applications using large language models (LLMs).",
+		"note": 5
+	},
+	{
+		"name": "webpilot",
+		"keywords": ["ai", "web", "summarize", "article", "generative"],
+		"url": "https://www.webpilot.ai/",
+		"ref": "",
+		"description": "WebPilot is an AI-powered tool designed for automating web browsing tasks, helping users retrieve information quickly and efficiently from any website.",
+		"note": 5
+	},
+	{
+		"name": "tokenizers",
+		"keywords": ["ai", "nlp", "nlu", "transformers", "tokenizer"],
+		"url": "https://huggingface.co/docs/tokenizers/index",
+		"ref": "https://github.com/huggingface/tokenizers",
+		"description": "Fast State-of-the-Art tokenizers optimized for research and production.",
+		"note": 5
+	},
+	{
+		"name": "auto-commit",
+		"keywords": [
+			"ai",
+			"generative",
+			"git",
+			"automation",
+			"workflow",
+			"github",
+			"rust"
+		],
+		"url": "https://github.com/m1guelpf/auto-commit",
+		"ref": "",
+		"description": "A tool that automatically generates commit messages for your Git repositories using OpenAI's GPT models.",
+		"note": 4
+	},
+	{
+		"name": "geminicommit",
+		"keywords": [
+			"ai",
+			"generative",
+			"git",
+			"automation",
+			"workflow",
+			"github",
+			"golang"
+		],
+		"url": "https://github.com/tfkhdyt/geminicommit",
+		"ref": "",
+		"description": "CLI that writes git commit messages for you with Google Gemini AI.",
+		"note": 5
+	}
+]

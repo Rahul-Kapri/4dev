@@ -1,0 +1,66 @@
+[
+	{
+		"name": "html5 up",
+		"keywords": ["template", "html", "css"],
+		"url": "https://html5up.net",
+		"ref": "",
+		"description": "Very modern and unique responsive HTML5/CSS3 themes.",
+		"note": 4
+	},
+	{
+		"name": "bootswatch",
+		"keywords": ["template", "bootstrap", "collection"],
+		"url": "https://bootswatch.com",
+		"ref": "",
+		"description": "Collection of free Bootstrap themes.",
+		"note": 4
+	},
+	{
+		"name": "UI design daily",
+		"keywords": ["template", "component", "figma", "sketch", "photoshop"],
+		"url": "https://www.uidesigndaily.com",
+		"ref": "",
+		"description": "Awesome UI components of all kinds.",
+		"note": 4
+	},
+	{
+		"name": "collect UI",
+		"keywords": ["template", "collection", "idea"],
+		"url": "https://collectui.com/designs",
+		"ref": "",
+		"description": "Daily inspiration collected from daily UI archives and beyond. Handpicked and updated daily.",
+		"note": 5
+	},
+	{
+		"name": "awwwards",
+		"keywords": ["template", "top", "idea"],
+		"url": "https://www.awwwards.com/",
+		"ref": "",
+		"description": "A website that evaluates and collects the best websites in the world in terms of UI.",
+		"note": 4
+	},
+	{
+		"name": "lapa.ninja",
+		"keywords": ["template", "idea"],
+		"url": "https://www.lapa.ninja/",
+		"ref": "",
+		"description": "Best landing page inspiration.",
+		"note": 4
+	},
+	{
+		"name": "buttons ui",
+		"keywords": ["template", "collection", "button", "idea", "css"],
+		"url": "https://getcssscan.com/css-buttons-examples",
+		"ref": "",
+		"description": "84 beautiful examples of CSS buttons.",
+		"note": 4
+	},
+	{
+		"name": "box shadow",
+		"keywords": ["template", "effect", "shaddow", "idea", "css"],
+		"url": "https://getcssscan.com/css-box-shadow-examples",
+		"ref": "",
+		"description": "91 Beautiful examples of CSS box-shadow.",
+		"note": 4
+	}
+]

@@ -1,0 +1,39 @@
+[
+	{
+		"name": "roadmap.sh",
+		"keywords": [
+			"roadmap",
+			"tutorial",
+			"frontend",
+			"backend",
+			"fullstack",
+			"devops",
+			"mobile",
+			"desktop",
+			"design",
+			"data",
+			"docs",
+			"security"
+		],
+		"url": "https://www.roadmap.sh/",
+		"ref": "",
+		"description": "roadmap.sh is a community effort to create roadmaps, guides, and other educational content to help developers choose their path and guide their learning.",
+		"note": 5
+	},
+	{
+		"name": "3d roadmap",
+		"keywords": ["roadmap", "3d", "webgl"],
+		"url": "https://github.com/oziw/3D-Web-Roadmap",
+		"ref": "",
+		"description": "A guide to learning 3D on the web.",
+		"note": 4
+	},
+	{
+		"name": "react-developer-roadmap",
+		"keywords": ["roadmap", "frontend", "react", "javascript"],
+		"url": "https://github.com/adam-golab/react-developer-roadmap",
+		"ref": "",
+		"description": "A guide to becoming a React developer.",
+		"note": 4
+	}
+]

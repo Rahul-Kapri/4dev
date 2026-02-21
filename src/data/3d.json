@@ -1,0 +1,247 @@
+[
+	{
+		"name": "sketchfab",
+		"keywords": ["3d", "model", "collection", "sharing", "download"],
+		"url": "https://sketchfab.com/",
+		"ref": "",
+		"description": "Sketchfab opens a new era of creativity by enabling anyone to easily publish and find 3D content online. With a community of millions of creators.",
+		"note": 5
+	},
+	{
+		"name": "polyheaven",
+		"keywords": ["3d", "model", "collection", "sharing", "download"],
+		"url": "https://polyhaven.com/",
+		"ref": "",
+		"description": "Poly Haven is a library of high-quality textures and 3D models. All files are released under the CC0 license, which means you can use them in personal or commercial projects without having to give credit.",
+		"note": 5
+	},
+	{
+		"name": "mixamo",
+		"keywords": [
+			"3d",
+			"animation",
+			"model",
+			"collection",
+			"sharing",
+			"download"
+		],
+		"url": "https://www.mixamo.com/",
+		"ref": "",
+		"description": "Mixamo is an online animation service that allows you to customize and animate 3D characters. Mixamo offers ready-to-use animations for 3D characters, saving time and money.",
+		"note": 5
+	},
+	{
+		"name": "turboSquid",
+		"keywords": ["3d", "model", "collection", "sharing", "download"],
+		"url": "https://www.turbosquid.com/",
+		"ref": "",
+		"description": "TurboSquid is an online marketplace for 3D models, textures, and 3D files. TurboSquid offers high-quality 3D models for games, movies, advertising, and architectural visualization.",
+		"note": 4
+	},
+	{
+		"name": "react-three-fiber",
+		"keywords": ["3d", "webgl", "threejs", "r3f", "react", "javascript"],
+		"url": "https://github.com/pmndrs/react-three-fiber",
+		"ref": "",
+		"description": "React Three Fiber is a 3D rendering library for React. It allows you to create interactive 3D applications using React and Three.js.",
+		"note": 5
+	},
+	{
+		"name": "react-three-rapier",
+		"keywords": [
+			"3d",
+			"physics",
+			"webgl",
+			"threejs",
+			"r3f",
+			"react",
+			"javascript"
+		],
+		"url": "https://github.com/pmndrs/react-three-rapier",
+		"ref": "https://codesandbox.io/s/rapier-character-controller-0b5o7u?file=/src/Player.jsx",
+		"description": "React Three Rapier is a 3D physics library for React Three Fiber. It allows you to simulate rigid bodies, soft bodies, joints, constraints, and collisions in a 3D environment.",
+		"note": 4
+	},
+	{
+		"name": "react-three-cannon",
+		"keywords": [
+			"3d",
+			"physics",
+			"webgl",
+			"threejs",
+			"r3f",
+			"react",
+			"javascript"
+		],
+		"url": "https://github.com/pmndrs/use-cannon/blob/master/packages/react-three-cannon/README.md",
+		"ref": "",
+		"description": "React hook for cannon-es. Use 3D physics in React Three Fiber.",
+		"note": 4
+	},
+	{
+		"name": "react-three-editor",
+		"keywords": [
+			"3d",
+			"editor",
+			"webgl",
+			"threejs",
+			"r3f",
+			"react",
+			"javascript"
+		],
+		"url": "https://github.com/pmndrs/react-three-editor",
+		"ref": "",
+		"description": "A 3D editor for React Three Fiber.",
+		"note": 4
+	},
+	{
+		"name": "react-three-drei",
+		"keywords": [
+			"3d",
+			"collection",
+			"webgl",
+			"threejs",
+			"r3f",
+			"react",
+			"javascript"
+		],
+		"url": "https://github.com/pmndrs/drei",
+		"ref": "",
+		"description": "Collection of utility components for React Three Fiber.",
+		"note": 5
+	},
+	{
+		"name": "camera-controls",
+		"keywords": ["3d", "camera", "webgl", "threejs", "javascript"],
+		"url": "https://yomotsu.github.io/camera-controls/",
+		"ref": "",
+		"description": "Camera controls for Three.js.",
+		"note": 4
+	},
+	{
+		"name": "three.js editor",
+		"keywords": ["3d", "editor", "webgl", "threejs", "javascript"],
+		"url": "https://threejs.org/editor/",
+		"ref": "",
+		"description": "An online 3D editor for Three.js.",
+		"note": 5
+	},
+	{
+		"name": "theatre.js",
+		"keywords": ["3d", "motion", "webgl", "threejs", "javascript"],
+		"url": "https://github.com/theatre-js/theatre",
+		"ref": "",
+		"description": "Motion design editor for the web.",
+		"note": 4
+	},
+	{
+		"name": "triplex",
+		"keywords": ["3d", "webgl", "threejs", "r3f", "react", "javascript"],
+		"url": "https://github.com/try-triplex/triplex",
+		"ref": "",
+		"description": "The 3D editor for React Three Fiber.",
+		"note": 4
+	},
+	{
+		"name": "gltf to r3f",
+		"keywords": [
+			"3d",
+			"generator",
+			"converter",
+			"component",
+			"webgl",
+			"threejs",
+			"r3f",
+			"react",
+			"javascript"
+		],
+		"url": "https://gltf.pmnd.rs/",
+		"ref": "",
+		"description": "Convert glTF files into React Three Fiber components.",
+		"note": 5
+	},
+	{
+		"name": "gltfjsx cli",
+		"keywords": [
+			"3d",
+			"cli",
+			"generator",
+			"converter",
+			"component",
+			"webgl",
+			"threejs",
+			"r3f",
+			"react",
+			"javascript"
+		],
+		"url": "https://github.com/pmndrs/gltfjsx",
+		"ref": "",
+		"description": "Turns GLTFs into JSX components.",
+		"note": 5
+	},
+	{
+		"name": "shap-e",
+		"keywords": ["3d", "generator", "ai", "model", "openai", "download"],
+		"url": "https://github.com/openai/shap-e#usage",
+		"ref": "",
+		"description": "Generate 3D objects conditioned on text or images.",
+		"note": 4
+	},
+	{
+		"name": "three.js",
+		"keywords": ["3d", "webgl", "threejs", "javascript"],
+		"url": "https://threejs.org/",
+		"ref": "",
+		"description": "Three.js is a JavaScript library for creating real-time 3D animations in a web browser. It is based on WebGL and enables the creation of interactive 3D scenes.",
+		"note": 5
+	},
+	{
+		"name": "draco",
+		"keywords": [
+			"3d",
+			"compress",
+			"performance",
+			"webgl",
+			"threejs",
+			"google",
+			"c++",
+			"javascript"
+		],
+		"url": "https://github.com/google/draco",
+		"ref": "",
+		"description": "Draco is a library for compressing and decompressing 3D geometric meshes and point clouds. It aims to improve the storage and transmission of 3D graphics.",
+		"note": 4
+	},
+	{
+		"name": "r3f-perf",
+		"keywords": [
+			"3d",
+			"performance",
+			"webgl",
+			"threejs",
+			"r3f",
+			"react",
+			"javascript"
+		],
+		"url": "https://github.com/utsuboco/r3f-perf",
+		"ref": "https://threejs.org/examples/#webgl_animation_keyframes",
+		"description": "Easily monitor your ThreeJS performance.",
+		"note": 4
+	},
+	{
+		"name": "model-viewer",
+		"keywords": ["3d", "editor", "webgl"],
+		"url": "https://github.com/playcanvas/model-viewer",
+		"ref": "",
+		"description": "3D model viewer supporting glTF 2.0 and PLY (3D Gaussian Splats).",
+		"note": 4
+	},
+	{
+		"name": "monstermash",
+		"keywords": ["3d", "2d", "ai", "generator", "drawing", "model", "download"],
+		"url": "https://monstermash.zone/#",
+		"ref": "",
+		"description": "Monster Mash is a new sketch-based modeling and animation tool.",
+		"note": 4
+	}
+]

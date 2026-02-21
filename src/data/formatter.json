@@ -1,0 +1,41 @@
+[
+	{
+		"name": "minify",
+		"keywords": ["formatter", "minify", "css", "javascript"],
+		"url": "https://www.minifier.org/",
+		"ref": "",
+		"description": "Make your website smaller and faster to load by minifying JS and CSS code.",
+		"note": 3
+	},
+	{
+		"name": "jsonformatter",
+		"keywords": ["formatter", "validator", "json", "javascript"],
+		"url": "https://jsonformatter.curiousconcept.com/",
+		"ref": "",
+		"description": "JSON Validator.",
+		"note": 4
+	},
+	{
+		"name": "smalldev.io",
+		"keywords": [
+			"formatter",
+			"minify",
+			"beautify",
+			"html",
+			"css",
+			"javascript"
+		],
+		"url": "https://smalldev.tools/",
+		"ref": "",
+		"description": "Free web developer tool to help with Beautify & Minify HTML/CSS/JavaScript, and many other handy tools. With a delightful interface.",
+		"note": 4
+	},
+	{
+		"name": "prettier",
+		"keywords": ["formatter", "beautify"],
+		"url": "https://prettier.io/",
+		"ref": "",
+		"description": "Prettier is a code formatter that supports various programming languages and can be integrated with many code editors.",
+		"note": 5
+	}
+]

@@ -1,0 +1,18 @@
+[
+	{
+		"name": "pixabay",
+		"keywords": ["video", "image"],
+		"url": "https://pixabay.com",
+		"ref": "",
+		"description": "Over 1.7 million high-quality images and videos.",
+		"note": 5
+	},
+	{
+		"name": "pexels",
+		"keywords": ["video", "image"],
+		"url": "https://www.pexels.com",
+		"ref": "",
+		"description": "The largest library of free videos, provided by the community.",
+		"note": 4
+	}
+]

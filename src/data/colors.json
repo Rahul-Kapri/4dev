@@ -1,0 +1,58 @@
+[
+	{
+		"name": "colorHunt",
+		"keywords": ["colors", "idea"],
+		"url": "https://colorhunt.co/palettes/popular",
+		"ref": "",
+		"description": "An open-source platform for color scheme inspiration with thousands of curated trendy color palettes.",
+		"note": 5
+	},
+	{
+		"name": "colorBrewer",
+		"keywords": ["colors", "map", "generator"],
+		"url": "https://colorbrewer2.org/#",
+		"ref": "",
+		"description": "The original color palette generator, also supporting colorblindness. Arguably the best scientifically.",
+		"note": 4
+	},
+	{
+		"name": "colorCurves",
+		"keywords": ["colors", "curve", "generator"],
+		"url": "https://colorcurves.app",
+		"ref": "",
+		"description": "Color palette generator that uses curves to generate color schemes.",
+		"note": 3
+	},
+	{
+		"name": "duo",
+		"keywords": ["colors", "combination", "idea"],
+		"url": "https://duo.alexpate.uk",
+		"ref": "",
+		"description": "Duo is a collection of color combinations I've curated from personal projects or found across the web.",
+		"note": 4
+	},
+	{
+		"name": "UI gradients",
+		"keywords": ["colors", "gradient", "generator"],
+		"url": "https://uigradients.com",
+		"ref": "",
+		"description": "User interface gradients color generator.",
+		"note": 4
+	},
+	{
+		"name": "coolors",
+		"keywords": ["colors", "palette", "generator"],
+		"url": "https://coolors.co",
+		"ref": "",
+		"description": "Color palette generator with advanced customization features.",
+		"note": 4
+	},
+	{
+		"name": "color contrast rule",
+		"keywords": ["colors", "accessibility", "contrast", "rule"],
+		"url": "https://dequeuniversity.com/rules/axe/4.9/color-contrast",
+		"ref": "",
+		"description": "Deque University provides accessibility training and tools, including guidelines for color contrast to meet WCAG standards.",
+		"note": 5
+	}
+]

@@ -1,0 +1,66 @@
+[
+	{
+		"name": "react.js",
+		"keywords": ["frontend", "library", "ui", "javascript"],
+		"url": "https://react.dev/",
+		"ref": "",
+		"description": "React is a powerful and flexible JavaScript library, designed to simplify the creation of interactive and dynamic user interfaces. With a focus on component composability and reusability, React enables developers to build scalable web applications with clear separation of concerns. Its declarative approach, based on creating reactive components, makes managing application state easy and offers optimized performance through its virtual DOM.",
+		"note": 5
+	},
+	{
+		"name": "vue.js",
+		"keywords": ["frontend", "framework", "ui", "javascript"],
+		"url": "https://vuejs.org/",
+		"ref": "",
+		"description": "Vue.js is a progressive, open-source JavaScript framework designed for building interactive and dynamic user interfaces with its simple and flexible structure, offering a reactive approach based on reusable components and efficient application state management, while seamlessly integrating with other libraries or existing projects.",
+		"note": 5
+	},
+	{
+		"name": "angular",
+		"keywords": ["frontend", "framework", "ui", "javascript"],
+		"url": "https://angular.io/",
+		"ref": "",
+		"description": "Angular is an open-source web development framework, based on TypeScript, designed by Google. It enables creating dynamic and scalable web applications using reusable components and component-based architecture, thus providing high performance and maintainability through its two-way data binding system and efficient application state management.",
+		"note": 5
+	},
+	{
+		"name": "svelte.js",
+		"keywords": ["frontend", "framework", "ui", "javascript"],
+		"url": "https://svelte.dev/",
+		"ref": "",
+		"description": "Svelte is an innovative JavaScript framework distinguished by its compile-to-build approach, allowing for generating optimized and performant code from declarative components, without requiring a runtime library at runtime. With its simple and expressive syntax, Svelte offers an efficient approach to creating reactive and scalable web applications, while minimizing bundle size and enhancing performance.",
+		"note": 5
+	},
+	{
+		"name": "solid.js",
+		"keywords": ["frontend", "library", "ui", "javascript"],
+		"url": "https://www.solidjs.com/",
+		"ref": "",
+		"description": "Solid is a performant and reactive JavaScript library, designed for creating dynamic and scalable user interfaces using a declarative approach based on reactive components. By focusing on reactivity and performance, Solid offers a lightweight and efficient alternative to traditional frameworks, while providing a smooth and intuitive development experience.",
+		"note": 5
+	},
+	{
+		"name": "qwik",
+		"keywords": ["frontend", "framework", "ui", "javascript"],
+		"url": "https://qwik.dev/",
+		"ref": "",
+		"description": "Qwik is a new kind of framework that can be picked up (no early JS execution and no hydration), designed for the edge and familiar to React developers.",
+		"note": 5
+	},
+	{
+		"name": "next.js",
+		"keywords": ["frontend", "framework", "ui", "javascript"],
+		"url": "https://nextjs.org/",
+		"ref": "",
+		"description": "Next.js is an open-source JavaScript framework based on React, developed to simplify the creation of scalable and performant web applications by offering server-side rendering, automatic routing, support for Server-Side Rendering (SSR) and Static Site Generation (SSG), as well as intuitive data management and seamless integration with technologies like TypeScript, CSS-in-JS, and GraphQL, allowing developers to design modern applications with increased efficiency and better user experience.",
+		"note": 5
+	},
+	{
+		"name": "nuxt.js",
+		"keywords": ["frontend", "framework", "ui", "javascript"],
+		"url": "https://nuxtjs.org/",
+		"ref": "",
+		"description": "Nuxt.js is a JavaScript framework based on Vue.js, designed to simplify the development of universal web applications by providing a predefined structure, server-side rendering, automatic routing, seamless SSR (Server-Side Rendering) and SSG (Static Site Generation) handling, as well as easy integration of modern technologies such as Vuex and Vue Router, enabling developers to focus on building features without worrying about complex technical aspects of configuration.",
+		"note": 5
+	}
+]

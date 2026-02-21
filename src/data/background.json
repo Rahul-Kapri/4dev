@@ -1,0 +1,74 @@
+[
+	{
+		"name": "pocoloco",
+		"keywords": ["background", "generator"],
+		"url": "https://pocoloco.io/",
+		"ref": "",
+		"description": "Generate dynamic backgrounds for your website.",
+		"note": 4
+	},
+	{
+		"name": "getwaves",
+		"keywords": ["background", "wave", "svg", "generator"],
+		"url": "https://getwaves.io/",
+		"ref": "",
+		"description": "A free SVG wave generator to create unique SVG waves for web design.",
+		"note": 4
+	},
+	{
+		"name": "clippy",
+		"keywords": ["background", "polygon", "geometric", "css"],
+		"url": "https://bennettfeely.com/clippy/",
+		"ref": "",
+		"description": "Edit an image as a polygon in CSS.",
+		"note": 4
+	},
+	{
+		"name": "cssgradient",
+		"keywords": ["background", "gradient", "fluent", "css", "generator"],
+		"url": "https://cssgradient.io/",
+		"ref": "",
+		"description": "An elegant gradient color generator for backgrounds.",
+		"note": 4
+	},
+	{
+		"name": "hero patterns",
+		"keywords": ["background", "geometric", "svg"],
+		"url": "http://www.heropatterns.com",
+		"ref": "",
+		"description": "A collection of reproducible SVG background patterns.",
+		"note": 4
+	},
+	{
+		"name": "nice-waves.js",
+		"keywords": ["background", "animation", "generator", "javascript"],
+		"url": "https://github.com/gVguy/nice-waves#nice-waves",
+		"ref": "",
+		"description": "Beautiful animated waves.",
+		"note": 3
+	},
+	{
+		"name": "particles.js",
+		"keywords": ["background", "animation", "generator", "javascript"],
+		"url": "https://particles.js.org/",
+		"ref": "",
+		"description": "A lightweight library to create particles.",
+		"note": 4
+	},
+	{
+		"name": "react-particles",
+		"keywords": ["background", "animation", "generator", "react", "javascript"],
+		"url": "https://www.npmjs.com/package/react-tsparticles",
+		"ref": "",
+		"description": "A particle library for React.",
+		"note": 4
+	},
+	{
+		"name": "vanta.js",
+		"keywords": ["background", "animation", "generator", "javascript"],
+		"url": "https://www.vantajs.com/",
+		"ref": "",
+		"description": "Animated website backgrounds in just a few lines of code.",
+		"note": 5
+	}
+]

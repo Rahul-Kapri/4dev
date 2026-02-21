@@ -1,0 +1,33 @@
+[
+	{
+		"name": "react-scroll",
+		"keywords": [
+			"scroll",
+			"effect",
+			"animation",
+			"frontend",
+			"react",
+			"javascript"
+		],
+		"url": "https://www.npmjs.com/package/react-scroll",
+		"ref": "",
+		"description": "React component to animate vertical scrolling.",
+		"note": 4
+	},
+	{
+		"name": "react-scroll-up-button",
+		"keywords": [
+			"scroll",
+			"effect",
+			"animation",
+			"frontend",
+			"component",
+			"react",
+			"javascript"
+		],
+		"url": "https://www.npmjs.com/package/react-scroll-up-button",
+		"ref": "",
+		"description": "React component for a fixed scroll-up button. The component contains all the necessary code to scroll to the top of the page (or desired position) using Easing Effect.",
+		"note": 4
+	}
+]

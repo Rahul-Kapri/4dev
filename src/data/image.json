@@ -1,0 +1,58 @@
+[
+	{
+		"name": "pixabay",
+		"keywords": ["image", "video"],
+		"url": "https://pixabay.com",
+		"ref": "",
+		"description": "Over 1.7 million high-quality images and videos.",
+		"note": 5
+	},
+	{
+		"name": "pexels",
+		"keywords": ["image", "video"],
+		"url": "https://www.pexels.com",
+		"ref": "",
+		"description": "The largest library of free videos, provided by the community.",
+		"note": 4
+	},
+	{
+		"name": "magdeleine",
+		"keywords": ["image", "theme"],
+		"url": "https://colorcurves.app",
+		"ref": "",
+		"description": "Gallery and free high-resolution photo every day.",
+		"note": 4
+	},
+	{
+		"name": "giphy",
+		"keywords": ["image", "gif", "collection"],
+		"url": "https://giphy.com/stickers/",
+		"ref": "",
+		"description": "Collection of GIF images.",
+		"note": 3
+	},
+	{
+		"name": "bloggif",
+		"keywords": ["image", "gif", "converter", "generator"],
+		"url": "https://www.bloggif.com/text",
+		"ref": "",
+		"description": "Convert text to GIF image.",
+		"note": 3
+	},
+	{
+		"name": "onlineOCR",
+		"keywords": ["image", "ocr", "converter", "generator"],
+		"url": "https://www.onlineocr.net/fr/",
+		"ref": "",
+		"description": "Convert image to text.",
+		"note": 4
+	},
+	{
+		"name": "Merge Image Online",
+		"keywords": ["image", "merge", "editor"],
+		"url": "https://merge.imageonline.co/",
+		"ref": "",
+		"description": "Merge Image Online is a free tool for merging multiple images into a single one, with customization options for image formats and layout.",
+		"note": 4
+	}
+]

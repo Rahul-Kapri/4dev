@@ -1,0 +1,311 @@
+[
+	{
+		"name": "MDN Web Docs",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"reference",
+			"frontend",
+			"backend",
+			"fullstack",
+			"html",
+			"css",
+			"javascript"
+		],
+		"url": "https://developer.mozilla.org/fr/",
+		"ref": "",
+		"description": "The reference for everything related to web development.",
+		"note": 5
+	},
+	{
+		"name": "bootstrap-cheatsheet",
+		"keywords": ["docs", "training", "tutorial", "bootstrap", "cheatsheet"],
+		"url": "https://bootstrap-cheatsheet.themeselection.com/index.html",
+		"ref": "",
+		"description": "An interactive list of Bootstrap 5 classes, variables, and mixins. The only Bootstrap 5 cheatsheet you'll need.",
+		"note": 4
+	},
+	{
+		"name": "devhint",
+		"keywords": ["docs", "training", "tutorial", "cheatsheet", "collection"],
+		"url": "https://devhints.io/",
+		"ref": "",
+		"description": "A collection of cheatsheets.",
+		"note": 5
+	},
+	{
+		"name": "devdocs",
+		"keywords": ["docs", "training", "tutorial", "collection"],
+		"url": "https://devdocs.io/",
+		"ref": "",
+		"description": "DevDocs combines several API documentations into a fast, organized, and searchable interface.",
+		"note": 5
+	},
+	{
+		"name": "jsDelivr",
+		"keywords": ["docs", "search", "cdn", "package"],
+		"url": "https://www.jsdelivr.com/",
+		"ref": "",
+		"description": "jsDelivr is a powerful search engine for developers, offering links to quickly access the official site, documentation, GitHub, or even directly download a package.",
+		"note": 5
+	},
+	{
+		"name": "33-concepts-js",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"tutorial",
+			"collection",
+			"algorithm",
+			"pattern",
+			"javascript"
+		],
+		"url": "https://github.com/robinmetral/33-concepts-js",
+		"ref": "",
+		"description": "33 concepts every JavaScript developer should know.",
+		"note": 5
+	},
+	{
+		"name": "fullstack-nodejs",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"fullstack",
+			"node",
+			"javascript"
+		],
+		"url": "https://morioh.com/a/7e75bc6e5041/nodejs-developer-roadmap-master-nodejs-by-following-this-roadmap",
+		"ref": "",
+		"description": "A comprehensive guide to becoming a Fullstack Node.js developer.",
+		"note": 5
+	},
+	{
+		"name": "typescript-node-series",
+		"keywords": [
+			"docs",
+			"tutorial",
+			"training",
+			"tutorial",
+			"node",
+			"javascript"
+		],
+		"url": "https://github.com/muneer-ahmed-khan/typescript-node-series",
+		"ref": "",
+		"description": "A series of tutorials to learn how to use TypeScript with Node.js.",
+		"note": 5
+	},
+	{
+		"name": "30secondsofcode",
+		"keywords": [
+			"docs",
+			"collection",
+			"training",
+			"tutorial",
+			"tutorial",
+			"algorithm",
+			"pattern",
+			"snippet"
+		],
+		"url": "https://www.30secondsofcode.org/",
+		"ref": "",
+		"description": "A collection of design patterns, tips, and useful snippets to solve problems.",
+		"note": 5
+	},
+	{
+		"name": "wtfjs",
+		"keywords": ["docs", "training", "tutorial", "javascript"],
+		"url": "https://github.com/denysdovhan/wtfjs/blob/master/README-fr-fr.md",
+		"ref": "",
+		"description": "Explanations about the quirks of JavaScript.",
+		"note": 5
+	},
+	{
+		"name": "node-best-practices",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"pattern",
+			"node",
+			"javascript"
+		],
+		"url": "https://github.com/goldbergyoni/nodebestpractices/blob/master/README.french.md",
+		"ref": "",
+		"description": "The best practices for Node.js.",
+		"note": 5
+	},
+	{
+		"name": "javascript-algorithms",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"algorithm",
+			"pattern",
+			"javascript"
+		],
+		"url": "https://github.com/trekhleb/javascript-algorithms/blob/master/README.fr-FR.md",
+		"ref": "",
+		"description": "Implementations of algorithms and data structures in JavaScript.",
+		"note": 5
+	},
+	{
+		"name": "javascript-questions",
+		"keywords": ["docs", "training", "tutorial", "javascript", "qcm"],
+		"url": "https://github.com/lydiahallie/javascript-questions/blob/master/fr-FR/README_fr-FR.md",
+		"ref": "",
+		"description": "A list of JavaScript questions to test your knowledge.",
+		"note": 5
+	},
+	{
+		"name": "bad-habits-react",
+		"keywords": ["docs", "training", "tutorial", "react", "javascript"],
+		"url": "https://dev.to/srmagura/bad-habits-of-mid-level-react-developers-b41",
+		"ref": "",
+		"description": "Bad habits of mid-level React developers.",
+		"note": 4
+	},
+	{
+		"name": "react-bits",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"pattern",
+			"react",
+			"javascript"
+		],
+		"url": "https://vasanthk.gitbooks.io/react-bits/content/",
+		"ref": "",
+		"description": "A compilation of React patterns, techniques, tips, and tricks.",
+		"note": 5
+	},
+	{
+		"name": "frontend-checklist",
+		"keywords": [
+			"docs",
+			"frontend",
+			"test",
+			"audit",
+			"pattern",
+			"performance",
+			"seo",
+			"security",
+			"html",
+			"css",
+			"javascript"
+		],
+		"url": "https://frontendchecklist.io/",
+		"ref": "https://github.com/thedaviddias/Front-End-Checklist",
+		"description": "The Front-End Checklist is an exhaustive list of elements you need to check before launching your website into production.",
+		"note": 5
+	},
+	{
+		"name": "the-book-of-secret-knowledge",
+		"keywords": [
+			"docs",
+			"awesome",
+			"training",
+			"tutorial",
+			"collection",
+			"reference"
+		],
+		"url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+		"ref": "",
+		"description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools, and more.",
+		"note": 5
+	},
+	{
+		"name": "best-practices",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"tutorial",
+			"pattern",
+			"frontend",
+			"backend",
+			"fullstack",
+			"reference"
+		],
+		"url": "https://github.com/cnumr/best-practices",
+		"ref": "",
+		"description": "115 good practices of Web eco-design.",
+		"note": 5
+	},
+	{
+		"name": "waytolearnx",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"collection",
+			"reference",
+			"qcm"
+		],
+		"url": "https://waytolearnx.com/",
+		"ref": "",
+		"description": "Learn the technical skills you need for the job you want. As a leader in online education and e-learning, we help you acquire the skills you need to succeed.",
+		"note": 5
+	},
+	{
+		"name": "web-applications",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"frontend",
+			"backend",
+			"fullstack"
+		],
+		"url": "https://www.robinwieruch.de/web-applications/",
+		"ref": "",
+		"description": "Knowing all the basic concepts of a web application.",
+		"note": 5
+	},
+	{
+		"name": "css-flexbox",
+		"keywords": ["docs", "training", "tutorial", "css", "flexbox"],
+		"url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+		"ref": "",
+		"description": "A comprehensive guide to learning Flexbox.",
+		"note": 5
+	},
+	{
+		"name": "component-party",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"collection",
+			"component",
+			"react",
+			"vue",
+			"angular",
+			"svelte",
+			"javascript"
+		],
+		"url": "https://component-party.dev/",
+		"ref": "https://github.com/matschik/component-party.dev",
+		"description": "Presentation of JS Web component frameworks by their syntax and features.",
+		"note": 5
+	},
+	{
+		"name": "js-127-patterns",
+		"keywords": [
+			"docs",
+			"training",
+			"tutorial",
+			"collection",
+			"pattern",
+			"javascript"
+		],
+		"url": "https://morioh.com/a/a76bc7d72226/127-useful-javascript-snippets-you-can-understand-in-30-seconds",
+		"ref": "",
+		"description": "127 useful JavaScript patterns.",
+		"note": 5
+	}
+]

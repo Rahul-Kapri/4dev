@@ -1,0 +1,75 @@
+[
+	{
+		"name": "fontawesome",
+		"keywords": [
+			"icons",
+			"fonts",
+			"typography",
+			"collection",
+			"svg",
+			"css",
+			"sass",
+			"less"
+		],
+		"url": "https://fontawesome.com/start",
+		"ref": "",
+		"description": "Font Awesome is a font and icon toolset based on CSS, LESS, and SASS.",
+		"note": 5
+	},
+	{
+		"name": "xicons",
+		"keywords": ["icons", "collection", "quick", "vue", "react"],
+		"url": "https://www.xicons.org/#",
+		"ref": "",
+		"description": "Ultra-comprehensive SVG Vue/React components integrated from fluentui-system-icons, ionicons, etc...",
+		"note": 5
+	},
+	{
+		"name": "uxwing",
+		"keywords": ["icons", "collection", "svg"],
+		"url": "https://uxwing.com",
+		"ref": "",
+		"description": "Well-optimized vector icon collection.",
+		"note": 4
+	},
+	{
+		"name": "lordIcons",
+		"keywords": ["icons", "collection", "svg", "lottie"],
+		"url": "https://lordicon.com/icons",
+		"ref": "",
+		"description": "Animated icon collection (svg - lottie).",
+		"note": 5
+	},
+	{
+		"name": "react-icons",
+		"keywords": ["icons", "collection", "react", "svg", "javascript"],
+		"url": "https://github.com/react-icons/react-icons",
+		"ref": "",
+		"description": "Icon collection for React.",
+		"note": 5
+	},
+	{
+		"name": "mui-icons",
+		"keywords": ["icons", "collection", "mui", "material", "svg"],
+		"url": "https://mui.com/material-ui/material-icons/",
+		"ref": "",
+		"description": "Icon collection for Material UI.",
+		"note": 5
+	},
+	{
+		"name": "devicons",
+		"keywords": ["icons", "collection", "dev", "svg"],
+		"url": "https://devicon.dev/",
+		"ref": "",
+		"description": "Icon collection for developers.",
+		"note": 5
+	},
+	{
+		"name": "icon8",
+		"keywords": ["icons", "collection", "various", "svg", "png", "favicon"],
+		"url": "https://www.icons8.com/",
+		"ref": "",
+		"description": "Icons8 provides a vast library of icons, illustrations, and design tools for various projects.",
+		"note": 4
+	}
+]

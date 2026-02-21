@@ -1,0 +1,74 @@
+[
+	{
+		"name": "discord.me",
+		"keywords": ["discord", "search", "community"],
+		"url": "https://discord.me/servers",
+		"ref": "",
+		"description": "Discord Me is a platform that connects people with public servers and bots. We are here to help you find the perfect server!.",
+		"note": 5
+	},
+	{
+		"name": "grafikart",
+		"keywords": ["discord", "community", "fr"],
+		"url": "https://discord.com/invite/rAuuD7Q",
+		"ref": "",
+		"description": "La communauté Discord de Grafikart est l'une des plus actives.",
+		"note": 5
+	},
+	{
+		"name": "speakJS",
+		"keywords": ["discord", "community", "javascript"],
+		"url": "https://discord.com/invite/FePZ6VR4",
+		"ref": "",
+		"description": "A community of over 16,000 JavaScript developers.",
+		"note": 5
+	},
+	{
+		"name": "nodeiflux",
+		"keywords": ["discord", "community", "runtime", "node", "javascript"],
+		"url": "https://discord.com/invite/aD42zPx",
+		"ref": "",
+		"description": "A friendly community of active and aspiring developers. This is a professional environment to learn, share knowledge, and grow personally and professionally.",
+		"note": 4
+	},
+	{
+		"name": "reactiflux",
+		"keywords": ["discord", "community", "react", "javascript"],
+		"url": "https://discord.gg/jGKhXV26d8",
+		"ref": "",
+		"description": "A dedicated community for ReactJS developers.",
+		"note": 5
+	},
+	{
+		"name": "fluent CI - community",
+		"keywords": ["discord", "community", "fluent", "ci", "cd", "devops"],
+		"url": "https://discord.gg/u8tmTBNQPW",
+		"ref": "",
+		"description": "Fluent CI is a Discord server for developers who want to discuss CI/CD and devops.",
+		"note": 5
+	},
+	{
+		"name": "qwik",
+		"keywords": ["discord", "community", "qwik", "javascript"],
+		"url": "https://discord.com/invite/eDrWHeqnnQ",
+		"ref": "",
+		"description": "A community of JavaScript developers focusing on the new Qwik framework.",
+		"note": 5
+	},
+	{
+		"name": "devcord",
+		"keywords": ["discord", "community", "dev"],
+		"url": "https://discord.com/invite/devcord",
+		"ref": "",
+		"description": "DevCord is a community of developers focusing on knowledge sharing and helping each other.",
+		"note": 5
+	},
+	{
+		"name": "bun",
+		"keywords": ["discord", "community", "runtime", "bun", "javascript"],
+		"url": "https://discord.gg/bun-876711213126520882",
+		"ref": "",
+		"description": "A community of passionate JavaScript developers on the new Bun runtime.",
+		"note": 5
+	}
+]

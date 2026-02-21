@@ -1,0 +1,41 @@
+[
+	{
+		"name": "deepscan",
+		"keywords": ["audit", "scanner", "debug"],
+		"url": "https://deepscan.io/",
+		"ref": "",
+		"description": "DeepScan is an advanced static analysis tool for JavaScript. You can inspect all of your JavaScript code thoroughly.",
+		"note": 4
+	},
+	{
+		"name": "GTmetrix",
+		"keywords": ["audit", "test", "performance"],
+		"url": "https://gtmetrix.com/",
+		"ref": "",
+		"description": "Optimizing website speed and performance.",
+		"note": 4
+	},
+	{
+		"name": "pagespeed insights",
+		"keywords": ["audit", "test", "performance", "debug", "google"],
+		"url": "https://pagespeed.web.dev",
+		"ref": "",
+		"description": "PageSpeed Insights analyzes the content of a web page, then generates suggestions to speed up the loading of that page.",
+		"note": 5
+	},
+	{
+		"name": "react-addons-perf",
+		"keywords": [
+			"audit",
+			"test",
+			"performance",
+			"debug",
+			"react",
+			"javascript"
+		],
+		"url": "https://legacy.reactjs.org/docs/perf.html",
+		"ref": "",
+		"description": "React Perf is a profiling tool for React applications. It is installed as an npm package and can be used to profile React applications written with classes or functions.",
+		"note": 4
+	}
+]

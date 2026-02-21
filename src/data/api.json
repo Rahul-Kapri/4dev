@@ -1,0 +1,58 @@
+[
+	{
+		"name": "rapidAPI",
+		"keywords": ["api"],
+		"url": "https://rapidapi.com/hub",
+		"ref": "",
+		"description": "Discover and connect to thousands of APIs.",
+		"note": 4
+	},
+	{
+		"name": "mvola",
+		"keywords": ["api", "mvola", "mobilemoney", "mg"],
+		"url": "https://www.mvola.mg/devportal/services/configs",
+		"ref": "",
+		"description": "API to integrate MVOLA into your applications.",
+		"note": 4
+	},
+	{
+		"name": "public-apis",
+		"keywords": ["api"],
+		"url": "https://github.com/public-apis/public-apis",
+		"ref": "",
+		"description": "A list of public APIs.",
+		"note": 5
+	},
+	{
+		"name": "steam-api",
+		"keywords": ["api", "steam", "rest"],
+		"url": "http://api.steampowered.com/ISteamApps/GetAppList/v0002/?key=STEAMKEY&format=json",
+		"ref": "",
+		"description": "API to retrieve the list of steam games.",
+		"note": 5
+	},
+	{
+		"name": "json-server",
+		"keywords": ["api", "rest", "server", "faker", "test"],
+		"url": "https://github.com/typicode/json-server",
+		"ref": "",
+		"description": "Get a complete fake REST API without coding in less than 30 seconds.",
+		"note": 5
+	},
+	{
+		"name": "google-translate-api",
+		"keywords": ["api", "google", "translate"],
+		"url": "https://github.com/matheuss/google-translate-api",
+		"ref": "",
+		"description": "A free and unlimited API for Google Translate.",
+		"note": 3
+	},
+	{
+		"name": "insomnia",
+		"keywords": ["api", "rest", "client", "test"],
+		"url": "https://insomnia.rest/",
+		"ref": "",
+		"description": "Insomnia is a powerful API client for testing, debugging, and designing HTTP requests, ideal for developers working with APIs.",
+		"note": 5
+	}
+]

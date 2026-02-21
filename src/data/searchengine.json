@@ -1,0 +1,18 @@
+[
+	{
+		"name": "meilisearch",
+		"keywords": ["searchengine", "performance", "database", "rust"],
+		"url": "https://github.com/meilisearch/meilisearch",
+		"ref": "",
+		"description": "An ultra-fast search API that easily integrates with your applications, websites, and workflows.",
+		"note": 5
+	},
+	{
+		"name": "elasticsearch",
+		"keywords": ["searchengine", "performance", "database"],
+		"url": "https://www.elastic.co/fr/elasticsearch",
+		"ref": "",
+		"description": "Elasticsearch is a distributed RESTful search and analytics engine, designed to meet a wide range of use cases. And their list keeps growing. A key component of the Elastic Stack, it centralizes your data storage and ensures ultra-fast search, high relevance, and powerful, scalable analytics.",
+		"note": 5
+	}
+]

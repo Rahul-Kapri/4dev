@@ -1,0 +1,26 @@
+[
+	{
+		"name": "frontendmentor",
+		"keywords": ["training", "frontend", "html", "css", "javascript"],
+		"url": "https://www.frontendmentor.io/",
+		"ref": "",
+		"description": "Solve real-world HTML, CSS, and JavaScript challenges while working on professional designs. Join 330,227 developers who are building projects, reviewing code, and helping each other get better.",
+		"note": 5
+	},
+	{
+		"name": "javascript30",
+		"keywords": ["training", "javascript"],
+		"url": "https://javascript30.com/",
+		"ref": "",
+		"description": "30 days Vanilla JS Coding Challenge, Build 30 things in 30 days with 30 tutorials, No frameworks, No compilers, No libraries!.",
+		"note": 5
+	},
+	{
+		"name": "app-ideas",
+		"keywords": ["training", "frontend", "backend", "fullstack"],
+		"url": "https://github.com/florinpop17/app-ideas",
+		"ref": "",
+		"description": "A collection of app ideas that can be used to improve your coding skills.",
+		"note": 5
+	}
+]

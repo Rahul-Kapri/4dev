@@ -1,0 +1,34 @@
+[
+	{
+		"name": "nodemailer",
+		"keywords": ["email", "mail", "smtp", "javascript"],
+		"url": "https://www.npmjs.com/package/nodemailer",
+		"ref": "",
+		"description": "Nodemailer is a node.js module that allows you to send emails.",
+		"note": 5
+	},
+	{
+		"name": "email-js-react",
+		"keywords": ["email", "mail", "smtp", "react", "javascript"],
+		"url": "https://www.emailjs.com/docs/examples/reactjs/",
+		"ref": "https://blog.devgenius.io/set-up-emailjs-in-react-app-from-scratch-42e669efc22a | https://dev.to/ethand91/using-emailjs-to-send-emails-from-the-frontend-ka9",
+		"description": "EmailJS is a service that allows you to send emails directly from the client.",
+		"note": 5
+	},
+	{
+		"name": "brevo",
+		"keywords": ["email", "mail", "smtp", "client", "manager"],
+		"url": "https://www.brevo.com/",
+		"ref": "https://mailtrap.io/blog/react-contact-form/",
+		"description": "Grow your business with Brevo, the all-in-one platform to manage your client relationships via email, SMS, chat, and more.",
+		"note": 4
+	},
+	{
+		"name": "10 minute mail",
+		"keywords": ["email", "mail", "privacy", "security"],
+		"url": "https://10minutemail.com/?lang=fr",
+		"ref": "",
+		"description": "A service providing temporary email addresses to protect your privacy.",
+		"note": 5
+	}
+]

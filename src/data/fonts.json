@@ -1,0 +1,42 @@
+[
+	{
+		"name": "fontawesome",
+		"keywords": ["fonts", "typography", "icons", "svg", "css", "sass", "less"],
+		"url": "https://fontawesome.com/start",
+		"ref": "",
+		"description": "Font Awesome is a font and icon toolkit based on CSS, LESS, and SASS.",
+		"note": 5
+	},
+	{
+		"name": "google fonts",
+		"keywords": ["fonts", "typography", "google"],
+		"url": "https://fonts.google.com",
+		"ref": "",
+		"description": "Library of around 1000 font families under free license.",
+		"note": 5
+	},
+	{
+		"name": "dafont",
+		"keywords": ["fonts", "typography"],
+		"url": "https://www.dafont.com",
+		"ref": "",
+		"description": "Archive of downloadable fonts for free.",
+		"note": 4
+	},
+	{
+		"name": "fontgeneratorguru",
+		"keywords": ["fonts", "typography", "generator"],
+		"url": "https://www.fontgeneratorguru.com/",
+		"ref": "",
+		"description": "Cool font generator!.",
+		"note": 4
+	},
+	{
+		"name": "fontsource",
+		"keywords": ["fonts", "typography"],
+		"url": "https://fontsource.org/",
+		"ref": "",
+		"description": "Fontsource provides self-hosted open-source fonts to use in your web projects.",
+		"note": 5
+	}
+]

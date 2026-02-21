@@ -1,0 +1,50 @@
+[
+	{
+		"name": "vite.js",
+		"keywords": ["builder", "bundle", "javascript"],
+		"url": "https://vitejs.dev/",
+		"ref": "",
+		"description": "Vite is a fast development tool for modern web applications, designed to provide a smooth and efficient development experience using on-demand compilation and integrated development server, thereby reducing compilation and reload times, while offering native support for ES6 modules, plugins, and build tools, making it easy to create high-performance and scalable web applications.",
+		"note": 5
+	},
+	{
+		"name": "evite.js",
+		"keywords": ["builder", "bundle", "electron", "javascript"],
+		"url": "https://evitejs.dev/",
+		"ref": "",
+		"description": "Next-generation Electron build tools based on Vite.js.",
+		"note": 4
+	},
+	{
+		"name": "webpack",
+		"keywords": ["builder", "bundle", "javascript"],
+		"url": "https://webpack.js.org/",
+		"ref": "",
+		"description": "Webpack is a module bundling and compilation tool designed to simplify the development process by bundling and optimizing the application's source files, while offering advanced dependency management, loaders, and plugins, enabling the creation of optimized bundles for deployment in production.",
+		"note": 4
+	},
+	{
+		"name": "turbopack",
+		"keywords": ["builder", "bundle", "javascript", "rust"],
+		"url": "https://turbopack.dev/",
+		"ref": "",
+		"description": "Webpack's successor powered by Rust. Turbopack is an incremental bundler optimized for JavaScript and TypeScript, written in Rust.",
+		"note": 5
+	},
+	{
+		"name": "create-react-app",
+		"keywords": ["builder", "bundle", "react", "javascript"],
+		"url": "https://create-react-app.dev/",
+		"ref": "",
+		"description": "Create React App is a ready-to-use React application creation tool, designed to simplify the process of setting up and starting a new project by providing a basic structure, startup and build scripts, as well as seamless integration with popular tools such as Babel, ESLint, and Prettier, allowing developers to focus on creating features without worrying about the technical aspects of configuration.",
+		"note": 4
+	},
+	{
+		"name": "esbuild",
+		"keywords": ["builder", "bundle", "javascript"],
+		"url": "https://esbuild.github.io/",
+		"ref": "",
+		"description": "esbuild is a fast and efficient build tool for modern web applications, designed to provide ultra-fast compilation times and native support for ES6 modules, while offering seamless integration with build tools and plugins, enabling the creation of optimized bundles for deployment in production.",
+		"note": 5
+	}
+]

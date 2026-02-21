@@ -1,0 +1,42 @@
+[
+	{
+		"name": "css loaders & spinners",
+		"keywords": ["loader", "spinner", "css"],
+		"url": "https://cssloaders.github.io/",
+		"ref": "",
+		"description": "This is a library with a collection of different types of CSS loaders, spinners.",
+		"note": 5
+	},
+	{
+		"name": "spinkit",
+		"keywords": ["loader", "spinner", "css"],
+		"url": "https://tobiasahlin.com/spinkit/",
+		"ref": "",
+		"description": "Simple CSS Spinners.",
+		"note": 4
+	},
+	{
+		"name": "react-preloaders2",
+		"keywords": ["loader", "preloader", "spinner", "react", "javascript"],
+		"url": "https://www.npmjs.com/package/react-preloaders2",
+		"ref": "https://github.com/vamosgs/react-preloaders",
+		"description": "This project is a fork of vamosgs.github.io/react-preloaders fixing a bug related to React duplication in the latest versions of React.",
+		"note": 5
+	},
+	{
+		"name": "react-loader-spinner",
+		"keywords": ["loader", "spinner", "react", "javascript"],
+		"url": "https://mhnpd.github.io/react-loader-spinner/",
+		"ref": "",
+		"description": "Stylish Spinners for Your ReactJS Applications.",
+		"note": 4
+	},
+	{
+		"name": "react-loading-screen",
+		"keywords": ["loader", "spinner", "react", "javascript"],
+		"url": "https://www.npmjs.com/package/react-loading-screen",
+		"ref": "",
+		"description": "A React loading screen. Can be used as a screensaver for the initial download of the application or as an overload screen for promises.",
+		"note": 4
+	}
+]

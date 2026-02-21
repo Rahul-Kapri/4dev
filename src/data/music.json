@@ -1,0 +1,18 @@
+[
+	{
+		"name": "mixkit",
+		"keywords": ["music", "sound"],
+		"url": "https://mixkit.co",
+		"ref": "",
+		"description": "Free music & sound effect for your projects.",
+		"note": 4
+	},
+	{
+		"name": "bensound",
+		"keywords": ["music"],
+		"url": "https://www.bensound.com/",
+		"ref": "",
+		"description": "Over 1.7 million high-quality images and videos.",
+		"note": 4
+	}
+]

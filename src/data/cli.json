@@ -1,0 +1,93 @@
+[
+	{
+		"name": "inquirer.js",
+		"keywords": ["cli", "prompt", "collection", "javascript"],
+		"url": "https://www.npmjs.com/package/inquirer",
+		"ref": "",
+		"description": "A collection of prompts for command-line interfaces.",
+		"note": 5
+	},
+	{
+		"name": "figlet",
+		"keywords": ["cli", "ascii", "art", "text", "javascript"],
+		"url": "https://www.npmjs.com/package/figlet",
+		"ref": "",
+		"description": "Create ASCII art from text strings.",
+		"note": 5
+	},
+	{
+		"name": "ora",
+		"keywords": ["cli", "spinner", "loader", "node", "javascript"],
+		"url": "https://www.npmjs.com/package/ora",
+		"ref": "",
+		"description": "An elegant spinner for command-line interfaces.",
+		"note": 5
+	},
+	{
+		"name": "chalk",
+		"keywords": ["cli", "color", "text", "node", "javascript"],
+		"url": "https://www.npmjs.com/package/chalk",
+		"ref": "",
+		"description": "Add colors to your text in the console.",
+		"note": 5
+	},
+	{
+		"name": "zsh-codex",
+		"keywords": [
+			"cli",
+			"linux",
+			"terminal",
+			"zsh",
+			"shell",
+			"ai",
+			"generative",
+			"sysadmin",
+			"openai",
+			"gpt",
+			"devops"
+		],
+		"url": "https://github.com/tom-doerr/zsh_codex",
+		"ref": "",
+		"description": "This is a ZSH plugin that allows you to use the OpenAI Codex AI in the command line.",
+		"note": 4
+	},
+	{
+		"name": "plz-cli",
+		"keywords": [
+			"cli",
+			"linux",
+			"terminal",
+			"zsh",
+			"shell",
+			"ai",
+			"generative",
+			"sysadmin",
+			"openai",
+			"gpt",
+			"devops"
+		],
+		"url": "https://github.com/m1guelpf/plz-cli",
+		"ref": "",
+		"description": "Copilot for your terminal.",
+		"note": 4
+	},
+	{
+		"name": "warp",
+		"keywords": [
+			"cli",
+			"linux",
+			"terminal",
+			"zsh",
+			"shell",
+			"ai",
+			"generative",
+			"sysadmin",
+			"devops",
+			"rust"
+		],
+		"url": "https://www.warp.dev/",
+		"ref": "",
+		"description": "Warp is the terminal reimagined with AI and collaborative tools for better productivity. Built with Rust for speed, intuitive out of the box.",
+		"note": 5
+	}
+]

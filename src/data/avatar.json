@@ -1,0 +1,34 @@
+[
+	{
+		"name": "bigheads",
+		"keywords": ["avatar", "profil", "generator"],
+		"url": "https://github.com/RobertBroersma/bigheads/",
+		"ref": "",
+		"description": "Easily generate avatars for your projects with Big Heads by Robert Broersma.",
+		"note": 5
+	},
+	{
+		"name": "getavataaars",
+		"keywords": ["avatar", "profil", "generator"],
+		"url": "https://getavataaars.com/",
+		"ref": "",
+		"description": "Fun and colorful free avatar web generation tool by Fang-Pen Lin using Pablo Stanley's sketch library.",
+		"note": 4
+	},
+	{
+		"name": "personas",
+		"keywords": ["avatar", "profil", "generator"],
+		"url": "https://personas.draftbit.com/",
+		"ref": "",
+		"description": "A playful avatar generator for the modern age.",
+		"note": 3
+	},
+	{
+		"name": "Avvvatars",
+		"keywords": ["avatar", "profil", "generator"],
+		"url": "https://avvvatars.com/?ref=dailydev",
+		"ref": "",
+		"description": "A simple tool for generating unique avatars for your projects.",
+		"note": 5
+	}
+]

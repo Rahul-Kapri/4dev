@@ -1,0 +1,18 @@
+[
+	{
+		"name": "node-emoji",
+		"keywords": ["emoji", "collection", "node", "javascript"],
+		"url": "https://www.npmjs.com/package/node-emoji",
+		"ref": "https://emojipedia.org/",
+		"description": "A collection of emojis for a Node.js project.",
+		"note": 4
+	},
+	{
+		"name": "unicode",
+		"keywords": ["emoji", "unicode", "collection", "node", "javascript"],
+		"url": "https://apps.timwhitlock.info/emoji/tables/unicode",
+		"ref": "",
+		"description": "A collection of emojis and unicode symbols.",
+		"note": 4
+	}
+]

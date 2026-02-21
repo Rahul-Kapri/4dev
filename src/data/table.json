@@ -1,0 +1,26 @@
+[
+	{
+		"name": "grid.js",
+		"keywords": ["table", "angular", "react", "vue", "javascript"],
+		"url": "https://gridjs.io/docs/index/",
+		"ref": "",
+		"description": "Grid.js is a free and open-source HTML table plugin written in TypeScript. It works with most JavaScript frameworks, including React, Angular, Vue, and VanillaJs.",
+		"note": 5
+	},
+	{
+		"name": "datatable.js",
+		"keywords": ["table", "jquery", "javascript"],
+		"url": "https://datatables.net/",
+		"ref": "",
+		"description": "DataTables is an open-source jQuery plugin for enhancing an HTML table. Created by Allan Jardine under the MIT license.",
+		"note": 5
+	},
+	{
+		"name": "react-table",
+		"keywords": ["table", "tanstack", "react", "javascript"],
+		"url": "https://react-table.tanstack.com/",
+		"ref": "",
+		"description": "React Table is a lightweight, extensible table library for React. It's designed to help you build simple or complex data tables in React quickly.",
+		"note": 5
+	}
+]

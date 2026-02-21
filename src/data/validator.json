@@ -1,0 +1,34 @@
+[
+	{
+		"name": "validator",
+		"keywords": ["validator", "security", "javascript"],
+		"url": "https://www.npmjs.com/package/validator",
+		"ref": "",
+		"description": "A library of string validators and sanitizers.",
+		"note": 4
+	},
+	{
+		"name": "validator.js",
+		"keywords": ["validator", "security", "javascript"],
+		"url": "https://github.com/validatorjs/validator.js",
+		"ref": "",
+		"description": "String validation and sanitization.",
+		"note": 5
+	},
+	{
+		"name": "yup",
+		"keywords": ["validator", "security", "javascript"],
+		"url": "https://www.npmjs.com/package/yup",
+		"ref": "",
+		"description": "Yup is a JavaScript schema builder for value parsing and validation. Define a schema, transform a value to match, validate the shape of an existing value, or both.",
+		"note": 4
+	},
+	{
+		"name": "zod",
+		"keywords": ["validator", "schema", "javascript"],
+		"url": "https://zod.dev/",
+		"ref": "",
+		"description": "A TypeScript-first schema declaration and validation library.",
+		"note": 5
+	}
+]

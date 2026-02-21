@@ -1,0 +1,107 @@
+[
+	{
+		"name": "evozi",
+		"keywords": ["download", "apk", "android"],
+		"url": "https://apps.evozi.com/apk-downloader/",
+		"ref": "",
+		"description": "A website that allows you to download APKs directly from the Play Store.",
+		"note": 5
+	},
+	{
+		"name": "apkpure",
+		"keywords": ["download", "apk", "android"],
+		"url": "https://apkpure.com/",
+		"ref": "",
+		"description": "A website that allows you to download APKs.",
+		"note": 5
+	},
+	{
+		"name": "uptodown",
+		"keywords": ["download", "apk", "android"],
+		"url": "https://uptodown.com",
+		"ref": "",
+		"description": "A website that allows you to download APKs.",
+		"note": 5
+	},
+	{
+		"name": "modyolo",
+		"keywords": ["download", "apk", "android", "mod"],
+		"url": "https://modyolo.com",
+		"ref": "",
+		"description": "A website that allows you to download modified APKs.",
+		"note": 5
+	},
+	{
+		"name": "y2mate",
+		"keywords": ["download", "youtube", "video", "audio", "mp4", "mp3"],
+		"url": "https://www.y2mate.com/en19",
+		"ref": "",
+		"description": "A website that allows you to download videos and audios from YouTube.",
+		"note": 5
+	},
+	{
+		"name": "x2download",
+		"keywords": ["download", "youtube", "video", "audio", "mp4", "mp3"],
+		"url": "https://x2download.com/fr29",
+		"ref": "",
+		"description": "A website that allows you to download videos and audios from YouTube.",
+		"note": 5
+	},
+	{
+		"name": "playlist downloader",
+		"keywords": [
+			"download",
+			"youtube",
+			"playlist",
+			"video",
+			"audio",
+			"mp4",
+			"mp3"
+		],
+		"url": "https://playlist.downloader.is/",
+		"ref": "",
+		"description": "A website that allows you to download YouTube playlists.",
+		"note": 4
+	},
+	{
+		"name": "filehippo",
+		"keywords": ["download", "software", "windows"],
+		"url": "https://filehippo.com/",
+		"ref": "",
+		"description": "A website that allows you to download software for Windows.",
+		"note": 4
+	},
+	{
+		"name": "getintopc",
+		"keywords": ["download", "software", "windows"],
+		"url": "https://getintopc.com/",
+		"ref": "",
+		"description": "A website that allows you to download software for Windows.",
+		"note": 5
+	},
+	{
+		"name": "commentcamarche",
+		"keywords": [
+			"download",
+			"software",
+			"windows",
+			"mac",
+			"linux",
+			"android",
+			"ios",
+			"fr"
+		],
+		"url": "https://www.commentcamarche.net/download/",
+		"ref": "",
+		"description": "Site de téléchargement de logiciels pour Windows, Mac, Linux, Android et iOS.",
+		"note": 5
+	},
+	{
+		"name": "facebook downloader",
+		"keywords": ["download", "facebook", "video"],
+		"url": "https://fdown.net/index.php",
+		"ref": "",
+		"description": "A website that allows you to download videos from Facebook.",
+		"note": 5
+	}
+]

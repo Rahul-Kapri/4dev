@@ -1,0 +1,194 @@
+[
+	{
+		"name": "magic.css",
+		"keywords": ["animation", "css"],
+		"url": "https://www.minimamente.com/project/magic/",
+		"ref": "",
+		"description": "A CSS animation library with magical effects.",
+		"note": 5
+	},
+	{
+		"name": "animate.css",
+		"keywords": ["animation", "css"],
+		"url": "https://animate.style/",
+		"ref": "",
+		"description": "Just-add-water CSS animations.",
+		"note": 4
+	},
+	{
+		"name": "animista.css",
+		"keywords": ["animation", "css"],
+		"url": "http://animista.net/",
+		"ref": "",
+		"description": "On-demand CSS animations.",
+		"note": 4
+	},
+	{
+		"name": "transitions & transforms",
+		"keywords": ["animation", "transition", "transform", "css"],
+		"url": "https://thoughtbot.com/blog/transitions-and-transforms",
+		"ref": "",
+		"description": "CSS Transitions and transformations for beginners.",
+		"note": 3
+	},
+	{
+		"name": "kute.js",
+		"keywords": ["animation", "javascript"],
+		"url": "https://thednp.github.io/kute.js/",
+		"ref": "",
+		"description": "KUTE.js is a JavaScript animation engine (component collection) for modern browsers.",
+		"note": 5
+	},
+	{
+		"name": "lax.js",
+		"keywords": ["animation", "scroll", "javascript"],
+		"url": "https://github.com/alexfoxy/laxxx",
+		"ref": "",
+		"description": "Simple, lightweight vanilla JavaScript plugin for creating smooth, beautiful animations when scrolling.",
+		"note": 4
+	},
+	{
+		"name": "wow.js",
+		"keywords": ["animation", "scroll", "javascript"],
+		"url": "https://github.com/graingert/wow/",
+		"ref": "",
+		"description": "Reveal CSS animations when scrolling a page.",
+		"note": 4
+	},
+	{
+		"name": "rellax.js",
+		"keywords": ["animation", "parallax", "javascript"],
+		"url": "https://dixonandmoe.com/rellax/",
+		"ref": "",
+		"description": "Ultra-lightweight vanilla JavaScript parallax library.",
+		"note": 4
+	},
+	{
+		"name": "simpleparallax.js",
+		"keywords": ["animation", "parallax", "javascript"],
+		"url": "https://simpleparallax.com/",
+		"ref": "",
+		"description": "The easiest way to achieve a parallax effect with JavaScript.",
+		"note": 4
+	},
+	{
+		"name": "tilt.js",
+		"keywords": ["animation", "hover", "jquery", "javascript"],
+		"url": "https://github.com/gijsroge/tilt.js/",
+		"ref": "",
+		"description": "A lightweight, 60+ fps requestAnimationFrame parallax hover tilt effect for jQuery.",
+		"note": 4
+	},
+	{
+		"name": "lightbox2.js",
+		"keywords": ["animation", "image", "javascript"],
+		"url": "https://lokeshdhakar.com/projects/lightbox2/",
+		"ref": "",
+		"description": "A small JS library for overlaying images on top of the current page.",
+		"note": 2
+	},
+	{
+		"name": "barba.js",
+		"keywords": ["animation", "transition", "javascript"],
+		"url": "https://barba.js.org/docs/getstarted/intro/",
+		"ref": "",
+		"description": "Barba.js is a small (7kb minified and compressed) and easy-to-use library that helps you create smooth transitions between pages of your website. It enables your website to function like a Single Page Application (SPA) and helps reduce the delay between your pages, minimize browser HTTP requests, and improve your user's web experience.",
+		"note": 5
+	},
+	{
+		"name": "granim.js",
+		"keywords": ["animation", "gradient", "javascript"],
+		"url": "https://sarcadass.github.io/granim.js/examples.html",
+		"ref": "",
+		"description": "Create smooth and interactive gradient animations with this small JavaScript library.",
+		"note": 4
+	},
+	{
+		"name": "vivus.js",
+		"keywords": ["animation", "image", "svg", "javascript"],
+		"url": "https://maxwellito.github.io/vivus/",
+		"ref": "",
+		"description": "Vivus is a lightweight (no dependencies) JavaScript class that allows you to animate SVGs, giving them the appearance of being drawn.",
+		"note": 4
+	},
+	{
+		"name": "typingSVG",
+		"keywords": ["animation", "image", "svg", "typing"],
+		"url": "https://readme-typing-svg.herokuapp.com/demo/",
+		"ref": "",
+		"description": "Customizable SVG dynamically generated that gives the impression of typing and deleting text.",
+		"note": 4
+	},
+	{
+		"name": "typed.js",
+		"keywords": ["animation", "typing", "javascript"],
+		"url": "https://mattboldt.com/demos/typed-js/",
+		"ref": "",
+		"description": "A JavaScript typing animation library.",
+		"note": 4
+	},
+	{
+		"name": "progressbar.js",
+		"keywords": ["animation", "progress", "javascript"],
+		"url": "https://mattboldt.com/demos/typed-js/",
+		"ref": "",
+		"description": "Responsive and fluid progress bars with animated SVG paths.",
+		"note": 4
+	},
+	{
+		"name": "tingle.js",
+		"keywords": ["animation", "modal", "javascript"],
+		"url": "https://tingle.robinparisi.com/",
+		"ref": "",
+		"description": "A minimalist and easy-to-use modal plugin written in Vanilla JS.",
+		"note": 5
+	},
+	{
+		"name": "stroll.js",
+		"keywords": ["animation", "scroll", "list", "javascript"],
+		"url": "https://lab.hakim.se/scroll-effects/",
+		"ref": "",
+		"description": "CSS3 list scroll effects.",
+		"note": 4
+	},
+	{
+		"name": "lottiefiles",
+		"keywords": ["animation", "json", "lottie", "image", "javascript"],
+		"url": "https://lottiefiles.com/",
+		"ref": "",
+		"description": "JSON animation library for web and mobile applications.",
+		"note": 5
+	},
+	{
+		"name": "lottie-react",
+		"keywords": ["animation", "json", "lottie", "image", "react", "javascript"],
+		"url": "https://github.com/LottieFiles/lottie-react",
+		"ref": "",
+		"description": "React component for Lottie animations.",
+		"note": 4
+	},
+	{
+		"name": "hover.css",
+		"keywords": ["animation", "hover", "collection", "effect", "css"],
+		"url": "https://ianlunn.github.io/Hover/",
+		"ref": "",
+		"description": "A collection of CSS3 hover effects.",
+		"note": 4
+	},
+	{
+		"name": "sample typing svg",
+		"keywords": ["animation", "typing", "svg"],
+		"url": "https://readme-typing-svg.herokuapp.com/demo/",
+		"ref": "",
+		"description": "Customizable SVG dynamically generated that gives the impression of typing and deleting text.",
+		"note": 4
+	},
+	{
+		"name": "driver.js",
+		"keywords": ["animation", "drive", "javascript"],
+		"url": "https://driverjs.com",
+		"ref": "https://github.com/kamranahmedse/driver.js",
+		"description": "A light-weight, no-dependency, vanilla JavaScript engine to drive the user's focus across the page.",
+		"note": 4
+	}
+]

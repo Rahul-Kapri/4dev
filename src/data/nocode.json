@@ -1,0 +1,10 @@
+[
+	{
+		"name": "builder.io",
+		"keywords": ["nocode", "frontend", "cms", "ui", "generator"],
+		"url": "https://builder.io",
+		"ref": "",
+		"description": "Builder.io is a headless visual CMS. Think of it as a drag-drop CMS that integrates with your existing codebase, allowing you and your team to edit content without having to write code.",
+		"note": 5
+	}
+]

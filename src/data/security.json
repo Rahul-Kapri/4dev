@@ -1,0 +1,82 @@
+[
+	{
+		"name": "bcrypt",
+		"keywords": ["security", "hash", "password", "javascript"],
+		"url": "https://www.npmjs.com/package/bcrypt",
+		"ref": "",
+		"description": "bcrypt is a password hashing algorithm.",
+		"note": 5
+	},
+	{
+		"name": "passport",
+		"keywords": ["security", "authentication", "node", "javascript"],
+		"url": "https://www.npmjs.com/package/passport",
+		"ref": "",
+		"description": "Passport is an authentication middleware for Node.js. It is extremely flexible and modular and can be easily integrated into any Express-based web application.",
+		"note": 5
+	},
+	{
+		"name": "urlvoid",
+		"keywords": ["security", "url", "scanner"],
+		"url": "https://www.urlvoid.com/",
+		"ref": "",
+		"description": "URLVoid is an online service that allows users to scan a website to detect malware and phishing activities.",
+		"note": 5
+	},
+	{
+		"name": "owasp-password-strength-test",
+		"keywords": ["security", "password", "validator", "test"],
+		"url": "https://github.com/nowsecure/owasp-password-strength-test",
+		"ref": "",
+		"description": "OWASP Password Strength Test is a tool that tests password strength based on OWASP criteria.",
+		"note": 5
+	},
+	{
+		"name": "bad-words",
+		"keywords": ["security", "filter", "validator", "test"],
+		"url": "https://www.npmjs.com/package/bad-words",
+		"ref": "",
+		"description": "Bad Words is a word filter that allows filtering offensive words.",
+		"note": 4
+	},
+	{
+		"name": "french-badwords-list",
+		"keywords": ["security", "filter", "collection", "validator", "test", "fr"],
+		"url": "https://www.npmjs.com/package/french-badwords-list",
+		"ref": "",
+		"description": "Liste de mots grossiers en français.",
+		"note": 4
+	},
+	{
+		"name": "virustotal",
+		"keywords": ["security", "malware", "scan", "upload", "analysis"],
+		"url": "https://www.virustotal.com/gui/home/upload",
+		"ref": "",
+		"description": "Analyze suspicious files and URLs to detect types of malware, automatically share them with the security community.",
+		"note": 5
+	},
+	{
+		"name": "infisical",
+		"keywords": ["security", "secrets", "encryption", "env", "golang"],
+		"url": "https://infisical.com/",
+		"ref": "https://github.com/Infisical/infisical",
+		"description": "All-in-one platform to securely manage application configuration and secrets across your team and infrastructure.",
+		"note": 5
+	},
+	{
+		"name": "haveibeenpwned",
+		"keywords": ["security", "safety", "account", "email"],
+		"url": "https://haveibeenpwned.com/",
+		"ref": "",
+		"description": "A tool to check if your email or phone number has been in a data breach.",
+		"note": 5
+	},
+	{
+		"name": "cloudflare",
+		"keywords": ["security", "ddos-protection", "cdn", "dns"],
+		"url": "https://www.cloudflare.com/",
+		"ref": "",
+		"description": "Cloudflare provides content delivery network services, DDoS mitigation, Internet security, and distributed domain name server services.",
+		"note": 5
+	}
+]

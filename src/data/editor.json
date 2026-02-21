@@ -1,0 +1,211 @@
+[
+	{
+		"name": "figma",
+		"keywords": [
+			"editor",
+			"design",
+			"ui",
+			"ux",
+			"illustrator",
+			"logo",
+			"image"
+		],
+		"url": "https://www.figma.com/",
+		"ref": "",
+		"description": "Figma is a web-based user interface design tool.",
+		"note": 5
+	},
+	{
+		"name": "photopea",
+		"keywords": ["editor", "photoshop"],
+		"url": "https://shadows.brumm.af/",
+		"ref": "",
+		"description": "An online Photoshop editor.",
+		"note": 5
+	},
+	{
+		"name": "vectr",
+		"keywords": ["editor", "illustrator"],
+		"url": "https://vectr.com/design/",
+		"ref": "",
+		"description": "Free vector graphics software.",
+		"note": 5
+	},
+	{
+		"name": "fancy-border",
+		"keywords": ["editor", "border", "generator"],
+		"url": "https://9elements.github.io/fancy-border-radius/full-control.html/",
+		"ref": "",
+		"description": "Eight values specifying border-radius in CSS ( border-radius generator ).",
+		"note": 3
+	},
+	{
+		"name": "remove.bg",
+		"keywords": ["editor", "background"],
+		"url": "https://www.remove.bg/fr/",
+		"ref": "",
+		"description": "Quickly remove image backgrounds.",
+		"note": 3
+	},
+	{
+		"name": "blobmaker",
+		"keywords": ["editor", "svg", "generator"],
+		"url": "https://www.blobmaker.app/",
+		"ref": "",
+		"description": "Blobmaker is a free generative design tool that helps you quickly create random, unique, organic-looking SVG shapes.",
+		"note": 4
+	},
+	{
+		"name": "mapInSeconds",
+		"keywords": ["editor", "stat", "map"],
+		"url": "http://mapinseconds.com/#",
+		"ref": "",
+		"description": "An easy way to visualize your data with a map.",
+		"note": 3
+	},
+	{
+		"name": "jsBin",
+		"keywords": ["editor", "javascript"],
+		"url": "https://jsbin.com/?js,console",
+		"ref": "",
+		"description": "Online JavaScript code editor.",
+		"note": 4
+	},
+	{
+		"name": "readme.so",
+		"keywords": ["editor", "markdown", "documentation"],
+		"url": "https://readme.so/fr/editor",
+		"ref": "",
+		"description": "The easiest way to create a README file in markdown.",
+		"note": 3
+	},
+	{
+		"name": "myposter",
+		"keywords": ["editor", "collage"],
+		"url": "https://www.myposter.fr/collage-photo",
+		"ref": "",
+		"description": "Photo collage.",
+		"note": 3
+	},
+	{
+		"name": "beFunky",
+		"keywords": ["editor", "cartoon"],
+		"url": "https://www.befunky.com/create/photo-to-cartoon",
+		"ref": "",
+		"description": "Cartoon yourself.",
+		"note": 3
+	},
+	{
+		"name": "canva",
+		"keywords": ["editor", "design", "illustrator", "logo", "image", "video"],
+		"url": "https://www.canva.com/",
+		"ref": "",
+		"description": "Canva is a free online graphic design tool.",
+		"note": 5
+	},
+	{
+		"name": "zety",
+		"keywords": ["editor", "cv", "resume", "job", "illustrator", "fr"],
+		"url": "https://zety.fr/",
+		"ref": "",
+		"description": "Creer un CV professionnel en ligne.",
+		"note": 5
+	},
+	{
+		"name": "lucidchart",
+		"keywords": [
+			"editor",
+			"diagram",
+			"chart",
+			"organization",
+			"presentation",
+			"management",
+			"team",
+			"generator"
+		],
+		"url": "https://lucid.app/documents#/documents?folder_id=recent",
+		"ref": "",
+		"description": "Lucidchart is a visual and collaborative workspace for creating diagrams.",
+		"note": 5
+	},
+	{
+		"name": "excalidraw",
+		"keywords": [
+			"editor",
+			"drawing",
+			"organization",
+			"presentation",
+			"management",
+			"team",
+			"generator"
+		],
+		"url": "https://excalidraw.com/",
+		"ref": "",
+		"description": "Excalidraw is a collaborative virtual whiteboard tool that allows you to easily draw diagrams that look like hand-drawn sketches.",
+		"note": 5
+	},
+	{
+		"name": "remove background",
+		"keywords": ["editor", "remover", "background", "image", "png"],
+		"url": "https://www.remove.bg/",
+		"ref": "",
+		"description": "Remove image background in 5 seconds.",
+		"note": 4
+	},
+	{
+		"name": "boxy SVG",
+		"keywords": ["editor", "illustrator", "svg", "image"],
+		"url": "https://boxy-svg.com/app",
+		"ref": "",
+		"description": "An online SVG editor.",
+		"note": 4
+	},
+	{
+		"name": "react-draft-wysiwyg",
+		"keywords": ["editor", "text", "react", "wysiwyg", "quill", "javascript"],
+		"url": "https://github.com/jpuri/react-draft-wysiwyg#readme) - [docs](https://jpuri.github.io/react-draft-wysiwyg/#/docs",
+		"ref": "",
+		"description": "A rich text WYSIWYG editor for React.",
+		"note": 4
+	},
+	{
+		"name": "quill.js",
+		"keywords": ["editor", "text", "wysiwyg", "quill", "javascript"],
+		"url": "https://quilljs.com/",
+		"ref": "",
+		"description": "Your powerful rich text editor.",
+		"note": 4
+	},
+	{
+		"name": "react-quill",
+		"keywords": ["editor", "text", "wysiwyg", "quill", "react", "javascript"],
+		"url": "https://www.npmjs.com/package/react-quill",
+		"ref": "",
+		"description": "A Quill component for React.",
+		"note": 4
+	},
+	{
+		"name": "quill-delta-to-html",
+		"keywords": [
+			"editor",
+			"converter",
+			"text",
+			"wysiwyg",
+			"quill",
+			"html",
+			"javascript"
+		],
+		"url": "https://github.com/nozer/quill-delta-to-html#readme",
+		"ref": "",
+		"description": "Convert Quill delta to HTML.",
+		"note": 4
+	},
+	{
+		"name": "balsamiq",
+		"keywords": ["editor", "wireframe", "design", "prototyping"],
+		"url": "https://balsamiq.com/",
+		"ref": "",
+		"description": "Balsamiq is a wireframing tool that allows users to easily design mockups for web and mobile projects.",
+		"note": 4
+	}
+]

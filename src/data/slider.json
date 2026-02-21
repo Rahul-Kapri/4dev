@@ -1,0 +1,42 @@
+[
+	{
+		"name": "swiper.js",
+		"keywords": ["slider", "angular", "react", "vue", "javascript"],
+		"url": "https://swiperjs.com/get-started/",
+		"ref": "",
+		"description": "Free, elegant, and modern carousel without jQuery. Available for Vanilla JS and all modern frameworks like React, Vue, Angular etc...",
+		"note": 5
+	},
+	{
+		"name": "splide.js",
+		"keywords": ["slider", "javascript"],
+		"url": "https://splidejs.com/",
+		"ref": "",
+		"description": "Splide is a lightweight, flexible, and accessible slider/carousel written in TypeScript. No dependencies, no Lighthouse errors.",
+		"note": 4
+	},
+	{
+		"name": "slick.js",
+		"keywords": ["slider", "jquery", "javascript"],
+		"url": "https://kenwheeler.github.io/slick/",
+		"ref": "",
+		"description": "Fully responsive and super lightweight carousel in jQuery.",
+		"note": 3
+	},
+	{
+		"name": "react-slick",
+		"keywords": ["slider", "react", "javascript"],
+		"url": "https://www.npmjs.com/package/react-slick",
+		"ref": "",
+		"description": "Fully responsive and super lightweight carousel in React.",
+		"note": 3
+	},
+	{
+		"name": "react-multi-carousel",
+		"keywords": ["slider", "react", "javascript"],
+		"url": "https://www.npmjs.com/package/react-multi-carousel",
+		"ref": "",
+		"description": "Fully responsive and super lightweight carousel in React.",
+		"note": 3
+	}
+]

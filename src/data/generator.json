@@ -1,0 +1,221 @@
+[
+	{
+		"name": "wix",
+		"keywords": ["generator"],
+		"url": "https://fr.wix.com/",
+		"ref": "",
+		"description": "Wix is a SaaS online platform that allows you to create HTML5 websites and their mobile version.",
+		"note": 4
+	},
+	{
+		"name": "ASCII art generator 1",
+		"keywords": ["generator", "ascii", "art"],
+		"url": "http://patorjk.com/software/taag/#p=display&h=2&f=Ogre&t=transfer-cli",
+		"ref": "",
+		"description": "ASCII art text generator to turn your messages into text art pictures.",
+		"note": 5
+	},
+	{
+		"name": "ASCII art generator 2",
+		"keywords": ["generator", "ascii", "art"],
+		"url": "https://manytools.org/hacker-tools/convert-images-to-ascii-art",
+		"ref": "",
+		"description": "ASCII art text generator to turn your messages into text art pictures.",
+		"note": 5
+	},
+	{
+		"name": "regex-generator",
+		"keywords": ["generator", "regex", "regular", "expression"],
+		"url": "https://regex-generator.olafneumann.org/",
+		"ref": "",
+		"description": "Regex generator.",
+		"note": 5
+	},
+	{
+		"name": "shields.io",
+		"keywords": ["generator", "badge"],
+		"url": "https://shields.io/",
+		"ref": "",
+		"description": "Create badges with your own customization.",
+		"note": 4
+	},
+	{
+		"name": "snippet-generator",
+		"keywords": ["generator", "snippet", "vscode", "sublimetext", "atom"],
+		"url": "https://snippet-generator.app/",
+		"ref": "",
+		"description": "A snippet generator for VScode, sublimetext and atom.",
+		"note": 4
+	},
+	{
+		"name": "privacy policy generator",
+		"keywords": ["generator", "privacy", "policy"],
+		"url": "https://app.termsfeed.com/wizard/privacy-policy",
+		"ref": "",
+		"description": "Privacy policy generator.",
+		"note": 4
+	},
+	{
+		"name": "yo",
+		"keywords": ["generator", "extension", "vscode", "javascript"],
+		"url": "https://yeoman.io/",
+		"ref": "",
+		"description": "Yeoman generator will guide you through the necessary steps to create your customization or extension by asking you for the required information.",
+		"note": 4
+	},
+	{
+		"name": "uuid",
+		"keywords": ["generator", "id", "identifier", "unique", "javascript"],
+		"url": "https://www.npmjs.com/package/uuid",
+		"ref": "",
+		"description": " Universal Unique Identifier (UUID) generator.",
+		"note": 5
+	},
+	{
+		"name": "pocketbase-uml",
+		"keywords": [
+			"generator",
+			"uml",
+			"backend",
+			"framework",
+			"baas",
+			"performance",
+			"standalone",
+			"database",
+			"golang",
+			"javascript"
+		],
+		"url": "https://dev.to/icflorescu/pocketbaseuml-2ci5",
+		"ref": "",
+		"description": "PocketBaseUML is a free and open-source UML diagram generator for PocketBase.",
+		"note": 5
+	},
+	{
+		"name": "fffuel",
+		"keywords": [
+			"generator",
+			"illustrator",
+			"image",
+			"background",
+			"svg",
+			"texture",
+			"gradient"
+		],
+		"url": "https://fffuel.co/",
+		"ref": "",
+		"description": "fffuel is a collection of free color tools and SVG generators for gradients, patterns, textures, shapes, and backgrounds.",
+		"note": 5
+	},
+	{
+		"name": "border-radius",
+		"keywords": ["generator", "border", "radius", "css"],
+		"url": "https://9elements.github.io/fancy-border-radius/full-control.html",
+		"ref": "",
+		"description": "A CSS border generator for rounded corners.",
+		"note": 5
+	},
+	{
+		"name": "brumm shadow maker",
+		"keywords": ["generator", "effect", "shadow"],
+		"url": "https://shadows.brumm.af/",
+		"ref": "",
+		"description": "Create a soft shadow.",
+		"note": 5
+	},
+	{
+		"name": "nanoid",
+		"keywords": ["generator", "id", "identifier", "unique", "javascript"],
+		"url": "https://www.npmjs.com/package/nanoid",
+		"ref": "",
+		"description": "Unique identifier generator.",
+		"note": 5
+	},
+	{
+		"name": "pc builder",
+		"keywords": ["generator", "pc", "build", "idea"],
+		"url": "https://pcpartpicker.com/list/",
+		"ref": "",
+		"description": "Build your own PC based on your needs and budget.",
+		"note": 4
+	},
+	{
+		"name": "meme generator",
+		"keywords": ["generator", "meme"],
+		"url": "https://imgflip.com/memegenerator",
+		"ref": "",
+		"description": "Create memes online.",
+		"note": 4
+	},
+	{
+		"name": "fontsign",
+		"keywords": ["generator", "font", "typography", "signature"],
+		"url": "https://fontmeme.com/fr/polices-de-signature/",
+		"ref": "",
+		"description": "Signature generator from fonts.",
+		"note": 4
+	},
+	{
+		"name": "sassdoc",
+		"keywords": ["generator", "documentation", "sass"],
+		"url": "https://github.com/SassDoc/sassdoc",
+		"ref": "",
+		"description": "Documentation generator for a project using Sass.",
+		"note": 5
+	},
+	{
+		"name": "persona maker",
+		"keywords": ["generator", "persona", "user"],
+		"url": "https://www.hubspot.fr/make-my-persona",
+		"ref": "",
+		"description": "Persona generator.",
+		"note": 4
+	},
+	{
+		"name": "flutterflow",
+		"keywords": ["generator", "flutter", "component", "ui", "ux", "dart"],
+		"url": "https://flutterflow.io/",
+		"ref": "",
+		"description": "Flutter component generator.",
+		"note": 5
+	},
+	{
+		"name": "anima",
+		"keywords": [
+			"generator",
+			"figma",
+			"design",
+			"tailwind",
+			"ui",
+			"ux",
+			"html",
+			"css",
+			"react",
+			"vue",
+			"javascript"
+		],
+		"url": "https://www.animaapp.com/",
+		"ref": "",
+		"description": "Create responsive prototypes, export HTML and CSS, React or Vue, or publish live websites from your design. Use Anima for Figma for free.",
+		"note": 5
+	},
+	{
+		"name": "function12",
+		"keywords": [
+			"generator",
+			"figma",
+			"design",
+			"tailwind",
+			"ui",
+			"ux",
+			"html",
+			"css",
+			"react",
+			"vue",
+			"javascript"
+		],
+		"url": "https://fn12.com/",
+		"ref": "",
+		"description": "Get the code, simply copy and paste that automatically converts Figma designs into frontend code.",
+		"note": 5
+	}
+]

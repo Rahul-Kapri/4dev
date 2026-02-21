@@ -1,0 +1,98 @@
+[
+	{
+		"name": "lodash",
+		"keywords": ["javascript"],
+		"url": "https://lodash.com/",
+		"ref": "",
+		"description": "JavaScript library that provides utility functions for functional programming.",
+		"note": 5
+	},
+	{
+		"name": "underscore",
+		"keywords": ["javascript"],
+		"url": "https://underscorejs.org/",
+		"ref": "",
+		"description": "Underscore.js is a utility-belt library for JavaScript that supports the usual suspects (each, map, reduce, filter, etc...) without extending JavaScript's core objects.",
+		"note": 4
+	},
+	{
+		"name": "debug",
+		"keywords": ["javascript"],
+		"url": "https://www.npmjs.com/package/debug",
+		"ref": "",
+		"description": "A tiny JavaScript debugging utility modeled after Node.js core's debugging technique.",
+		"note": 4
+	},
+	{
+		"name": "browserify",
+		"keywords": ["javascript"],
+		"url": "http://browserify.org/",
+		"ref": "",
+		"description": "Browserify is a tool that allows you to write Node.js-style modules that compile for use in the browser.",
+		"note": 4
+	},
+	{
+		"name": "nodemon",
+		"keywords": ["javascript"],
+		"url": "https://nodemon.io/",
+		"ref": "",
+		"description": "nodemon is a utility that monitors for changes in files and automatically restarts the server.",
+		"note": 4
+	},
+	{
+		"name": "dotenv",
+		"keywords": ["javascript"],
+		"url": "https://www.npmjs.com/package/dotenv",
+		"ref": "",
+		"description": "Dotenv is a zero-dependency module that loads environment variables from a .env file into process.env.",
+		"note": 4
+	},
+	{
+		"name": "prompt-sync",
+		"keywords": ["javascript"],
+		"url": "https://www.npmjs.com/package/prompt-sync",
+		"ref": "",
+		"description": "A simple prompt for Node.js.",
+		"note": 4
+	},
+	{
+		"name": "fs-extra",
+		"keywords": ["javascript"],
+		"url": "https://www.npmjs.com/package/fs-extra",
+		"ref": "",
+		"description": "fs-extra adds file system methods that aren't included in the native fs module.",
+		"note": 4
+	},
+	{
+		"name": "execa",
+		"keywords": ["javascript", "cli", "process"],
+		"url": "https://www.npmjs.com/package/execa",
+		"ref": "",
+		"description": "Run commands in a child process.",
+		"note": 5
+	},
+	{
+		"name": "file-saver",
+		"keywords": ["javascript", "file"],
+		"url": "https://www.npmjs.com/package/file-saver",
+		"ref": "",
+		"description": "Save files easily in the browser.",
+		"note": 4
+	},
+	{
+		"name": "jsr",
+		"keywords": ["javascript", "opensource", "package", "registry"],
+		"url": "https://jsr.io/",
+		"ref": "",
+		"description": "The open-source package registry for modern JavaScript and TypeScript.",
+		"note": 5
+	},
+	{
+		"name": "biome",
+		"keywords": ["javascript", "linter", "formatter", "fixer"],
+		"url": "https://biomejs.dev/",
+		"ref": "https://github.com/biomejs/biome",
+		"description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+		"note": 5
+	}
+]

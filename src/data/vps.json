@@ -1,0 +1,26 @@
+[
+	{
+		"name": "contabo",
+		"keywords": ["vps", "server", "hosting"],
+		"url": "https://contabo.com/en/vps/",
+		"ref": "",
+		"description": "We offer high quality Virtual Private Servers with the best price-to-performance ratio (featuring NVMe SSDs, and a truckload of RAM and traffic) so you can build more for less.",
+		"note": 5
+	},
+	{
+		"name": "kimsufi",
+		"keywords": ["vps", "server", "hosting", "fr"],
+		"url": "https://www.kimsufi.com/fr/vps/",
+		"ref": "",
+		"description": "Avec nos serveurs VPS pas chers, vous hébergez vos sites web et applications web à moindre coût tout en bénéficiant d'une flexibilité et d'une disponibilité matérielles garanties. L'accès root de votre machine virtuelle vous permet de gérer sa configuration et de contrôler vos ressources pour en ajouter davantage si l'évolution de votre projet le nécessite.",
+		"note": 4
+	},
+	{
+		"name": "sitebunker",
+		"keywords": ["vps", "server", "hosting"],
+		"url": "https://sitebunker.net/vps-servers/",
+		"ref": "",
+		"description": "Choose from VPS Server packages below with dedicated resources and unlimited traffic or we can customize a package for your needs.",
+		"note": 4
+	}
+]

@@ -1,0 +1,115 @@
+[
+	{
+		"name": "node.js",
+		"keywords": ["backend", "runtime", "javascript"],
+		"url": "https://nodejs.org/",
+		"ref": "",
+		"description": "Node.js is a server-side JavaScript runtime environment, based on Chrome's V8 JavaScript engine. It uses an asynchronous, event-driven I/O model, making it lightweight and efficient. Node.js is used for building web applications and server-side APIs in JavaScript.",
+		"note": 4
+	},
+	{
+		"name": "deno",
+		"keywords": ["backend", "runtime", "javascript"],
+		"url": "https://deno.land/",
+		"ref": "",
+		"description": "Deno is a server-side JavaScript runtime environment created by Ryan Dahl, the creator of Node.js. Deno is built on the best ideas of Node.js but fixes its mistakes and improves its features. Deno is secure by default, requires no third-party package manager, and comes with a built-in set of features.",
+		"note": 5
+	},
+	{
+		"name": "bun.js",
+		"keywords": ["backend", "runtime", "javascript"],
+		"url": "https://bun.sh/",
+		"ref": "",
+		"description": "Bun is a JavaScript runtime, package manager, test runner, and bundler built from scratch using the Zig programming language. It was designed by Jarred Sumner to replace Node.js. Bun is fast, secure, and easy to use.",
+		"note": 5
+	},
+	{
+		"name": "low latency runtime (llrt)",
+		"keywords": ["backend", "runtime", "javascript"],
+		"url": "https://github.com/awslabs/llrt",
+		"ref": "",
+		"description": "LLRT (Low Latency Runtime) is an experimental lightweight JavaScript runtime designed to meet the growing demand for fast and efficient serverless applications.",
+		"note": 4
+	},
+	{
+		"name": "express",
+		"keywords": ["backend", "framework", "javascript"],
+		"url": "https://expressjs.com/",
+		"ref": "",
+		"description": "Express.js is a minimalist and flexible framework for Node.js, allowing for fast and efficient creation of web applications and APIs by providing simple routing, request, and response handlers, as well as extensible middleware modules, giving developers complete control over server configuration and behavior, while promoting a lightweight and unobtrusive approach to server-side development.",
+		"note": 5
+	},
+	{
+		"name": "hono",
+		"keywords": ["backend", "framework", "javascript"],
+		"url": "https://hono.dev/",
+		"ref": "",
+		"description": "A small, fast web framework for TypeScript and JavaScript.",
+		"note": 5
+	},
+	{
+		"name": "nest.js",
+		"keywords": ["backend", "framework", "angular", "javascript"],
+		"url": "https://nestjs.com/",
+		"ref": "",
+		"description": "Nest.js is a progressive and extensible Node.js framework, inspired by Angular, that allows for building efficient and modular backend applications using TypeScript, offering a module-based architecture, robust dependency injection, and seamless integration with third-party libraries, thus promoting clean and maintainable code writing for developers.",
+		"note": 5
+	},
+	{
+		"name": "symfony",
+		"keywords": ["backend", "framework", "php"],
+		"url": "https://symfony.com/",
+		"ref": "",
+		"description": "Symfony is a robust and highly modular PHP framework, promoting rapid development and maintainability of complex web applications through its flexible component-based architecture, advanced dependency management via Composer, extensive features such as session management, authentication, and data validation, as well as an active community and bundle ecosystem allowing for easy extension of its core functionalities.",
+		"note": 5
+	},
+	{
+		"name": "laravel",
+		"keywords": ["backend", "framework", "php"],
+		"url": "https://laravel.com/",
+		"ref": "",
+		"description": "Laravel is an elegant and expressive PHP framework, known for its simplicity and power, offering clean and intuitive syntax as well as a plethora of out-of-the-box features such as the Eloquent ORM, database migrations management, smooth routing, session management, and advanced security, making it a popular choice for rapid development of modern and scalable web applications.",
+		"note": 5
+	},
+	{
+		"name": "pocketbase",
+		"keywords": [
+			"backend",
+			"framework",
+			"baas",
+			"performance",
+			"standalone",
+			"database",
+			"golang",
+			"javascript"
+		],
+		"url": "https://pocketbase.io/",
+		"ref": "",
+		"description": "PocketBase is an open-source tool aimed at streamlining the development process by providing essential backend features in a single executable file. Its user-friendly approach allows developers to implement a robust backend functionality with minimal setup. Use it as a standalone application OR as a framework, which you can extend via Go and JavaScript hooks to create your own portable custom backend.",
+		"note": 5
+	},
+	{
+		"name": "supabase",
+		"keywords": ["backend", "baas", "database", "opensource", "javascript"],
+		"url": "https://supabase.com/",
+		"ref": "",
+		"description": "Supabase is an open-source alternative to Firebase, offering a real-time PostgreSQL database and RESTful API, along with user management, authentication, file storage, and database triggers features, all hosted on your own infrastructure, making it an ideal solution for modern web applications requiring a performant and scalable database.",
+		"note": 5
+	},
+	{
+		"name": "firebase",
+		"keywords": ["backend", "baas", "database", "google", "javascript"],
+		"url": "https://firebase.google.com/",
+		"ref": "",
+		"description": "Firebase, Inc. is a set of cloud computing backend services and application development platforms provided by Google. It hosts databases, services, authentication, and integration for a variety of applications, including Android, iOS, JavaScript, Node.",
+		"note": 5
+	},
+	{
+		"name": "fiber",
+		"keywords": ["backend", "framework", "golang"],
+		"url": "https://github.com/gofiber/fiber",
+		"ref": "",
+		"description": "An Express-inspired web framework written in Go with high performance.",
+		"note": 5
+	}
+]

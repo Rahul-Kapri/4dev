@@ -1,0 +1,66 @@
+[
+	{
+		"name": "yggtorrent",
+		"keywords": ["torrent", "download", "fr"],
+		"url": "https://www.yggtorrent.wtf/",
+		"ref": "",
+		"description": "YggTorrent est un site de téléchargement de torrent : Films, Séries, Albums, Logiciels, Jeux, etc...",
+		"note": 5
+	},
+	{
+		"name": "torrent9",
+		"keywords": ["torrent", "download"],
+		"url": "https://www.torrent9.fm/",
+		"ref": "",
+		"description": "Torrent9 allows you to download torrents of movies, series, music, software, and games. Direct access to 30,000 torrents without registration and without ratio!.",
+		"note": 5
+	},
+	{
+		"name": "cpasbien",
+		"keywords": ["torrent", "download", "fr"],
+		"url": "https://www.cpasbien.to/",
+		"ref": "",
+		"description": "Telecharger des torrents de films, séries, musique, logiciels et jeux.",
+		"note": 4
+	},
+	{
+		"name": "piratebay",
+		"keywords": ["torrent", "download"],
+		"url": "https://thepirate-bay.org/home133",
+		"ref": "",
+		"description": "Download music, movies, games, software and much more. The Pirate Bay is the galaxy's most resilient BitTorrent site.",
+		"note": 5
+	},
+	{
+		"name": "torrentSeeker",
+		"keywords": ["torrent", "search"],
+		"url": "https://torrentz2.eu/",
+		"ref": "",
+		"description": "TorrentSeeker is a powerful torrent search combining results from dozens of torrent search engines.",
+		"note": 5
+	},
+	{
+		"name": "1337x",
+		"keywords": ["torrent", "download"],
+		"url": "https://1337x.to/",
+		"ref": "",
+		"description": "1337x is a search engine to find your favorite torrents.",
+		"note": 4
+	},
+	{
+		"name": "seedr",
+		"keywords": ["torrent", "download", "cloud"],
+		"url": "https://www.seedr.cc/",
+		"ref": "",
+		"description": "Seedr is a secure and anonymous torrent download service that allows you to direct download torrent files anonymously.",
+		"note": 4
+	},
+	{
+		"name": "zbigz",
+		"keywords": ["torrent", "download", "cloud"],
+		"url": "https://zbigz.com/",
+		"ref": "",
+		"description": "ZbigZ is a cloud storage service that lets you download torrents directly from your browser.",
+		"note": 4
+	}
+]

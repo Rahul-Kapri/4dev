@@ -1,0 +1,26 @@
+[
+	{
+		"name": "tinyPNG",
+		"keywords": ["compress", "image"],
+		"url": "https://tinypng.com/",
+		"ref": "",
+		"description": "Intelligent PNG and JPEG compression.",
+		"note": 4
+	},
+	{
+		"name": "resize-image",
+		"keywords": ["compress", "resize"],
+		"url": "https://www.iloveimg.com/resize-image",
+		"ref": "",
+		"description": "Resize JPG, PNG, SVG, or GIF by setting new height and width pixels. Bulk edit image dimensions.",
+		"note": 4
+	},
+	{
+		"name": "iloveimg",
+		"keywords": ["compress", "resize"],
+		"url": "https://www.iloveimg.com/fr/redimensionner-image",
+		"ref": "",
+		"description": "Resize multiple images at once!.",
+		"note": 3
+	}
+]

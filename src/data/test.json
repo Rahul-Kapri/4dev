@@ -1,0 +1,34 @@
+[
+	{
+		"name": "mocha",
+		"keywords": ["test", "framework", "unit", "javascript"],
+		"url": "https://mochajs.org/",
+		"ref": "",
+		"description": "Mocha is a flexible and powerful JavaScript testing framework, primarily used for testing Node.js applications and front-end applications with a simple and expressive syntax. It provides a comprehensive set of tools for writing and running tests, supports both asynchronous and synchronous test styles, and allows the use of various assertion libraries to verify expected behaviors, thereby providing developers with an effective way to ensure the quality and reliability of their code.",
+		"note": 4
+	},
+	{
+		"name": "jest",
+		"keywords": ["test", "framework", "unit", "javascript"],
+		"url": "https://jestjs.io/",
+		"ref": "",
+		"description": "Jest is a modern, developer-friendly, and performant JavaScript testing framework, primarily used for testing Node.js and front-end applications. With its zero-configuration setup, ease of use, and seamless integration with Babel, TypeScript, and other popular tools, Jest enables developers to write tests quickly and efficiently, while offering advanced features such as automatic mocking, snapshots, and parallel execution, ensuring a pleasant and efficient testing experience.",
+		"note": 5
+	},
+	{
+		"name": "keyboard-test",
+		"keywords": ["test", "keyboard", "hardware"],
+		"url": "https://www.onlinemictest.com/fr/keyboard-test/",
+		"ref": "",
+		"description": "Keyboard Test is a simple and convenient online tool that allows you to test the keys of a computer keyboard in real-time.",
+		"note": 4
+	},
+	{
+		"name": "verdaccio",
+		"keywords": ["test", "npm", "package", "registry", "proxy"],
+		"url": "https://github.com/verdaccio/verdaccio",
+		"ref": "https://dev.to/one-beyond/different-approaches-to-testing-your-own-packages-locally-verdaccio-5hd8",
+		"description": "Verdaccio is an open-source npm package registry server that allows managing private packages locally by storing them in a local cache and publishing them to a local server. It offers a simple and effective solution for testing npm packages locally, allowing developers to install, publish, and manage them seamlessly without having to publish them to the public npm registry.",
+		"note": 5
+	}
+]

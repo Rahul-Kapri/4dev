@@ -1,0 +1,18 @@
+[
+	{
+		"name": "itsfoss",
+		"keywords": ["blog", "gnu", "linux", "opensource"],
+		"url": "https://itsfoss.com/",
+		"ref": "",
+		"description": "This doesn't really have anything to do with web dev but could serve you, with It's FOSS, you'll learn the latest news from the open-source world. You'll also learn how to effectively use Linux through top-notch tutorials and experts ...",
+		"note": 5
+	},
+	{
+		"name": "korben",
+		"keywords": ["blog", "techno", "fr"],
+		"url": "https://korben.info/",
+		"ref": "",
+		"description": "Le meilleur site tech du monde visible et invisible, #logiciel #crypto #cybersecurite #linux #astuces ...",
+		"note": 4
+	}
+]
